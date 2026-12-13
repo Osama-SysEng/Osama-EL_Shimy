@@ -97,7 +97,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const filter = btn.getAttribute('data-filter');
       projectCards.forEach(card => {
-        if (filter === 'all' || card.getAttribute('data-category') === filter) {
+        const cats = (card.getAttribute('data-category') || '').split(/\s+/);
+        if (filter === 'all' || cats.includes(filter)) {
           card.classList.remove('hidden');
         } else {
           card.classList.add('hidden');
@@ -117,7 +118,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const filter = btn.getAttribute('data-filter');
       galleryCards.forEach(card => {
-        if (filter === 'all' || card.getAttribute('data-category') === filter) {
+        const cats = (card.getAttribute('data-category') || '').split(/\s+/);
+        if (filter === 'all' || cats.includes(filter)) {
           card.classList.remove('hidden');
         } else {
           card.classList.add('hidden');
@@ -342,7 +344,20 @@ document.addEventListener('DOMContentLoaded', () => {
       renderProjectSimulator(projectId, lang);
     }
 
-    modalGithub.href = `https://github.com/Osama-SysEng/${projectId}`;
+    const repoMap = {
+      tabeeby: 'Tabeeby',
+      laeeb: 'Al-La-eeb',
+      mawasilati: 'Mawasilati',
+      oss: 'Osama-EL_Shimy',
+      smartEngineer: 'AI-Smart-Engineer',
+      allamni: 'Allamni-Apex',
+      smartMonitor: 'ai-smart-monitor',
+      theHr: 'the-hr',
+      safetyRobot: 'Safety-Robot',
+      fleetIntel: 'AI-Fleet-Intelligence',
+      algeriaBot: 'Algeria-AI-Sales-Bot'
+    };
+    modalGithub.href = `https://github.com/Osama-SysEng/${repoMap[projectId] || 'Osama-EL_Shimy'}`;
 
     projectModal.classList.remove('hidden');
     document.body.style.overflow = 'hidden';

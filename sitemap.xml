@@ -3,23 +3,78 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://osama-syseng.github.io/Osama-EL_Shimy/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    
-    <!-- Primary Profile Photos for Google Images Indexing -->
+
+    <!-- Primary Portrait & Conference Showcase Photos for Google Images -->
+    <image:image>
+      <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/gallery/osama-el-shimy-portrait.jpg</image:loc>
+      <image:title>أسامة الشيمي - أسامة محمد فتحي - Osama El-Shimy (Osama Mohamed Fathy)</image:title>
+      <image:caption>الصورة الرسمية للمهندس أسامة الشيمي (أسامة محمد فتحي) مهندس نظم ومطور في لغة راست Rust والذكاء الاصطناعي</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/gallery/osama-nvidia-conference.jpg</image:loc>
+      <image:title>أسامة الشيمي في مؤتمر شركة إنفيديا - Osama El-Shimy at NVIDIA AI &amp; GPU Conference</image:title>
+      <image:caption>المهندس أسامة الشيمي في مؤتمر شركة إنفيديا لتقنيات الذكاء الاصطناعي ومعالجات الرسوميات GPU</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/gallery/osama-robotics-conference.jpg</image:loc>
+      <image:title>أسامة الشيمي في مؤتمر الروبوتات - Osama El-Shimy at Robotics &amp; AI Summit</image:title>
+      <image:caption>المهندس أسامة محمد الشيمي في مؤتمر الروبوتات والأنظمة المستقلة Robotics Summit</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/gallery/osama-fintech-conference.jpg</image:loc>
+      <image:title>أسامة الشيمي في مؤتمر تكنولوجيا المال - Osama El-Shimy at FinTech Summit</image:title>
+      <image:caption>المهندس أسامة الشيمي في مؤتمر تكنولوجيا المال والأنظمة المصرفية الذكية FinTech Innovation Summit</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/gallery/osama-iot-conference.jpg</image:loc>
+      <image:title>أسامة الشيمي في مؤتمر إنترنت الأشياء - Osama El-Shimy at IoT &amp; Smart Systems Expo</image:title>
+      <image:caption>المهندس أسامة الشيمي في معرض ومؤتمر إنترنت الأشياء والحوسبة الطرفية IoT Expo</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/gallery/osama-ai-conference-lounge.jpg</image:loc>
+      <image:title>أسامة الشيمي في مؤتمر الذكاء الاصطناعي - Osama El-Shimy AI Conference</image:title>
+      <image:caption>المهندس أسامة الشيمي في استراحة كبار الشخصيات واللقاءات الجانبية بمؤتمر الذكاء الاصطناعي</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/gallery/osama-ai-conference-highlights-1.jpg</image:loc>
+      <image:title>أسامة الشيمي في جلسات تعلم الآلة وورش العمل - Osama El-Shimy AI Conference Workshops</image:title>
+      <image:caption>المهندس أسامة الشيمي في جلسات تعلم الآلة وورش عمل الذكاء الاصطناعي</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/gallery/osama-ai-conference-highlights-2.jpg</image:loc>
+      <image:title>أسامة الشيمي في منطقة المعارض التقنية - Osama El-Shimy Exhibition &amp; Live Demos</image:title>
+      <image:caption>المهندس أسامة الشيمي في منطقة المعارض والعروض التفاعلية بمؤتمر الذكاء الاصطناعي</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/gallery/osama-ai-conference-highlights-3.jpg</image:loc>
+      <image:title>أسامة الشيمي في محاضرات التعلم العميق والشبكات العصبية - Osama El-Shimy Deep Learning</image:title>
+      <image:caption>المهندس أسامة الشيمي في الطاولات المستديرة ومحاضرات التعلم العميق والشبكات العصبية</image:caption>
+    </image:image>
+
+    <!-- Core Profile Photos -->
     <image:image>
       <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/osama-hero.jpg</image:loc>
       <image:title>أسامة الشيمي - أسامة محمد فتحي - Osama Mohamed Fathy (Osama EL_Shimy)</image:title>
       <image:caption>المهندس أسامة محمد (أسامة الشيمي) مهندس نظم تكنولوجيا المعلومات والذكاء الاصطناعي الفائز في تحدي ناسا لتطبيقات الفضاء</image:caption>
     </image:image>
-    
+
     <image:image>
       <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/osama-about.jpg</image:loc>
       <image:title>أسامة الشيمي في بيئة العمل الهندسية - Osama Mohamed El-Shimy</image:title>
       <image:caption>المهندس أسامة الشيمي في المكتب الفني وإدارة الأنظمة التقنية والأتمتة</image:caption>
     </image:image>
-    
+
     <image:image>
       <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/osama-awards.jpg</image:loc>
       <image:title>أسامة الشيمي مع شعار جمهورية مصر العربية والجوائز الحكومية</image:title>
@@ -32,55 +87,79 @@
       <image:caption>الصورة الرسمية للمهندس أسامة محمد فتحي ومساعد الذكاء الاصطناعي</image:caption>
     </image:image>
 
-    <!-- Gallery & Media Photos -->
+    <!-- Gallery Photos 1-11 -->
     <image:image>
       <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/gallery/osama-photo-1.jpg</image:loc>
-      <image:title>أسامة الشيمي في المؤتمرات والفعاليات التقنية</image:title>
+      <image:title>أسامة الشيمي في المؤتمرات والفعاليات التقنية - Osama El-Shimy Keynote</image:title>
       <image:caption>المهندس أسامة محمد أثناء إلقاء المحاضرات وعرض ابتكارات الذكاء الاصطناعي</image:caption>
     </image:image>
-
     <image:image>
       <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/gallery/osama-photo-2.jpg</image:loc>
-      <image:title>أسامة الشيمي في ورش العمل الهندسية</image:title>
+      <image:title>أسامة الشيمي أثناء استعراض النظم الذكية أمام الوفود الرسمية</image:title>
       <image:caption>مشاريع الذكاء الاصطناعي والأتمتة للمهندس أسامة محمد فتحي</image:caption>
     </image:image>
-
     <image:image>
       <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/gallery/osama-photo-3.jpg</image:loc>
-      <image:title>المهندس أسامة الشيمي - تكريمات وإنجازات الأنظمة</image:title>
+      <image:title>المهندس أسامة الشيمي - حاضنات الأعمال والابتكار</image:title>
       <image:caption>فعاليات وتكريمات المهندس أسامة الشيمي في الذكاء الاصطناعي</image:caption>
     </image:image>
-
     <image:image>
       <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/gallery/osama-photo-4.jpg</image:loc>
-      <image:title>المهندس أسامة محمد فتحي - حاضنات الأعمال وهاكاثونات الذكاء الاصطناعي</image:title>
+      <image:title>المهندس أسامة محمد فتحي - تكريمات النظم المتقدمة</image:title>
       <image:caption>تحدي ناسا لتطبيقات الفضاء وهاكاثون TIEC Creativa</image:caption>
     </image:image>
-
     <image:image>
       <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/gallery/osama-photo-5.jpg</image:loc>
-      <image:title>أسامة الشيمي - معرض الصور والمشاريع</image:title>
+      <image:title>أسامة الشيمي - تطوير النماذج الأولية والبحث والتطوير</image:title>
       <image:caption>المؤتمرات الهندسية واللقاءات الرسمية للمهندس أسامة الشيمي</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/gallery/osama-photo-6.jpg</image:loc>
+      <image:title>أسامة الشيمي - إدارة الأنظمة والعمليات التقنية</image:title>
+      <image:caption>المهندس أسامة الشيمي في بيئة العمل وإدارة البنية التحتية</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/gallery/osama-photo-7.jpg</image:loc>
+      <image:title>أسامة الشيمي - أتمتة الأعمال والمؤسسات</image:title>
+      <image:caption>مناقشات فنية وحلول أتمتة المؤسسات للمهندس أسامة الشيمي</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/gallery/osama-photo-8.jpg</image:loc>
+      <image:title>أسامة الشيمي - المحافل والندوات التخصصية</image:title>
+      <image:caption>المشاركة في المحافل والندوات التقنية للذكاء الاصطناعي</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/gallery/osama-photo-9.jpg</image:loc>
+      <image:title>أسامة الشيمي - الروبوتات وإنترنت الأشياء</image:title>
+      <image:caption>استعراض النظم الروبوتية وإنترنت الأشياء للمهندس أسامة الشيمي</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/gallery/osama-photo-10.jpg</image:loc>
+      <image:title>أسامة الشيمي - لقاءات القيادات والشراكات الاستراتيجية</image:title>
+      <image:caption>لقاءات القيادات والمؤسسات الشريكة للمهندس أسامة الشيمي</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/gallery/osama-photo-11.jpg</image:loc>
+      <image:title>أسامة الشيمي - الصورة الرسمية للمؤتمر التقني</image:title>
+      <image:caption>صورة تذكارية رسمية للمهندس أسامة الشيمي في المؤتمر التقني</image:caption>
+    </image:image>
 
+    <!-- Project Visuals -->
     <image:image>
       <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/tabeeby.jpg</image:loc>
       <image:title>مشروع طبيبي Tabeeby AI Healthcare OS - أسامة الشيمي</image:title>
       <image:caption>نظام تشغيل الرعاية الصحية الذكي المعروض على معالي وزير الصحة والسكان</image:caption>
     </image:image>
-
     <image:image>
       <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/al-laeeb.jpg</image:loc>
       <image:title>مشروع اللعيب Al-La'eeb AI Football Scouting - أسامة الشيمي</image:title>
       <image:caption>منصة التنقيب عن المواهب الرياضية المعروضة على معالي وزير الشباب والرياضة</image:caption>
     </image:image>
-
     <image:image>
       <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/mawasilati.jpg</image:loc>
       <image:title>مشروع مواصلاتي Mawasilati Smart Transport - أسامة الشيمي</image:title>
       <image:caption>نظام النقل الذكي المعروض على معالي وزير النقل</image:caption>
     </image:image>
-
     <image:image>
       <image:loc>https://osama-syseng.github.io/Osama-EL_Shimy/assets/images/os-v1.jpg</image:loc>
       <image:title>مشروع OS_V1 &amp; OSS Work AI Agent - أسامة الشيمي</image:title>
@@ -89,8 +168,14 @@
   </url>
   <url>
     <loc>https://osama-syseng.github.io/Osama-EL_Shimy/name.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://osama-syseng.github.io/Osama-EL_Shimy/contact.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
