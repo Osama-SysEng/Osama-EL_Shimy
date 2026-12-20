@@ -280,7 +280,7 @@ const translations = {
     // AI Assistant Widget
     assistant: {
       title: "مساعد أسامة الذكي",
-      status: "متصل · يجيب عن أي سؤال حول أسامة",
+      status: "متصل · مدرب على 20 مستودعاً (RAG + Multi-Provider)",
       placeholder: "اسألني أي شيء عن أسامة: مهاراته، لغة راست، مشاريعه، مؤتمراته أو تواصل معه...",
       send: "إرسال",
       welcome: "أهلاً بك في منصة Osama! أنا المساعد الذكي للمهندس أسامة محمد الشيمي (مهندس ومطور في لغة راست Rust، وخبير النظم والذكاء الاصطناعي). اسألني عن أي شيء يخص خبراته، أو مهاراته الـ 8 على GitHub، أو مشاريعه، أو مشاركاته في مؤتمرات الروبوتات والمال وIoT وإنفيديا، أو أرسل له رسالة فورية!",
@@ -574,7 +574,7 @@ const translations = {
     // AI Assistant Widget
     assistant: {
       title: "Osama AI Assistant",
-      status: "Online · Ask Anything About Osama",
+      status: "Online · Trained on 20 Repos (RAG + Multi-Provider)",
       placeholder: "Ask anything about Osama: Rust, GitHub skills, projects, conferences, or contact...",
       send: "Send",
       welcome: "Welcome to Osama Platform! I am Eng. Osama El-Shimy's AI Assistant (IT Systems Engineer, Rust Language Engineer & Developer, and AI Architect). Ask me anything about his Rust work, 8 GitHub skill packs, 11 projects, Robotics/FinTech/IoT/NVIDIA conferences, or message him directly!",
