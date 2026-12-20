@@ -24,7 +24,7 @@ const translations = {
       greeting: "مرحباً بكم في منصة Osama الرسمية، أنا",
       name: "أسامة محمد فتحي (أسامة الشيمي)",
       role: "مهندس نظم تكنولوجيا المعلومات · مهندس ومطور في لغة راست (Rust) · معماري الذكاء الاصطناعي والأتمتة",
-      tagline: "مهندس ومطور في لغة راست (Rust) نفسها، وباني منصات مراقبة فورية، وأتمتة متقدمة للعمليات، و8 حزم مهارات مفتوحة المصدر على GitHub، ونماذج ذكاء اصطناعي فائزة بجوائز دولية وحكومية عُرضت أمام وزراء في الحكومة المصرية.",
+      tagline: "مهندس ومطور في لغة راست (Rust) نفسها، وباني مصنع البرمجيات بالذكاء الاصطناعي OSS Work، ومنصات مراقبة فورية، و8 حزم مهارات مفتوحة المصدر على GitHub، ونماذج ذكاء اصطناعي فائزة بجوائز دولية وحكومية عُرضت أمام وزراء في الحكومة المصرية.",
       ctaProjects: "استكشف المشاريع الفائزة",
       ctaChat: "تحدث مع مساعد أسامة الذكي",
       whatsappBtn: "مراسلة واتساب فورية",
@@ -41,7 +41,7 @@ const translations = {
       heading: "عن المهندس أسامة الشيمي (أسامة محمد فتحي)",
       subheading: "مهندس ومطور في لغة راست (Rust) · هندسة النظم · الذكاء الاصطناعي التوليدي والأتمتة",
       bio1: "مهندس نظم تكنولوجيا معلومات ومهندس ومطور في لغة راست (Rust) نفسها، ومعماري أتمتة ذكية بخبرة تتجاوز 5 سنوات في هندسة النظم عالية الأداء، وتطوير الأنظمة الآمنة بالذاكرة، وتكامل أنظمة ERP (SAP, Odoo, Salesforce)، والبنية التحتية السحابية، ووكلاء الذكاء الاصطناعي المستقلين.",
-      bio2: "مبتكر مستقل وراء 19 مستودعاً مفتوح المصدر على GitHub (تشمل 8 حزم مهارات هندسية متخصصة و11 مشروعاً تقنياً)، و5 مشاريع ذكاء اصطناعي حاصدة لجوائز كبرى — عُرض ثلاثة منها مباشرة على وزراء في الحكومة المصرية (الصحة، الشباب والرياضة، والنقل) — إلى جانب الفوز المحلي في تحدي ناسا NASA Space Apps 2025 من بين 551 حدثاً عالمياً، والمشاركة الفعالة في مؤتمرات الذكاء الاصطناعي والروبوتات وتكنولوجيا المال وإنترنت الأشياء وإنفيديا.",
+      bio2: "مبتكر مستقل وراء 20 مستودعاً مفتوح المصدر على GitHub (تشمل 8 حزم مهارات هندسية متخصصة و12 مشروعاً تقنياً أبرزها OSS Work مصنع البرمجيات بالذكاء الاصطناعي)، و5 مشاريع ذكاء اصطناعي حاصدة لجوائز كبرى — عُرض ثلاثة منها مباشرة على وزراء في الحكومة المصرية (الصحة، الشباب والرياضة، والنقل) — إلى جانب الفوز المحلي في تحدي ناسا NASA Space Apps 2025 من بين 551 حدثاً عالمياً، والمشاركة الفعالة في مؤتمرات الذكاء الاصطناعي والروبوتات وتكنولوجيا المال وإنترنت الأشياء وإنفيديا.",
       location: "القاهرة، مصر",
       email: "ososama7979@gmail.com",
       phone: "+20 115 612 4827",
@@ -119,10 +119,10 @@ const translations = {
           tags: ["Traffic Prediction", "Egyptian Dialect NLP", "Smart Transit", "Cross-Platform", "RAG"]
         },
         oss: {
-          title: "OSS Work & OS_V1 — نموذج الذكاء الاصطناعي الهجين والوكيل المكتبي المستقل",
-          award: "الفائز المحلي، ناسا Space Apps 2025 · المركز الأول، Creativa Hackathon (260+ مشروع)",
-          desc: "وكيل ذكاء اصطناعي مستقل بالكامل يعمل على سطح المكتب بدون الحاجة لمحرر أكواد أو منصات خارجية مع بوابة API خاصة. يدمج النموذج الهجين OS_V1 محرك تفكير عقلاني مع نموذج لغوي ينجز أنظمة ERP كاملة في 87 ثانية! يتحكم في الجهاز بحساب مستقل مع تصفح كامل والتعلم بالهندسة العكسية REA ومعالجة 1M توكن لكل رسالة ونظام بصري متكامل من 6 عدسات تحاكي العين البشرية.",
-          tags: ["Autonomous Agent", "Hybrid Reasoning", "1M Context", "Reverse Engineering", "Computer Vision"]
+          title: "OSS Work — مصنع البرمجيات بالذكاء الاصطناعي (AI Software Factory)",
+          award: "الفائز المحلي، ناسا Space Apps 2025 · المركز الأول، Creativa Hackathon (260+ مشروع) · Rust/Tauri + Cloudflare",
+          desc: "مصنع برمجيات متكامل يعمل خلف نافذة محادثة واحدة: وكيل محلي خفيف مبني بلغة Rust/Tauri (مثبّت ≤ 30 ميجابايت، ~200 ميجابايت RAM بدون Docker أو خادم قواعد بيانات محلي) متصل بنواة سحابية مجانية على Cloudflare Workers تدير شركة كاملة من الوكلاء المتخصصين (CEO، CTO، Architect، وفرق ثلاثية) عبر خط أنابيب من 13 مرحلة (P0–P12). يتميز بتسجيل دخول مرة واحدة لكل منصة (API أولاً عبر NVIDIA NIM وGroq وCloudflare Workers AI وGemini وOpenRouter، ثم المتصفح المحلي، ثم التسليم اليدوي)، والاستبدال الذكي للمنصات، والمحولات التكيفية، وخزنة مفاتيح مشفرة بأذونات زمنية، وبناء واختبار معزول في GitHub Actions، و3 أبواب بشرية فقط (Gate A، Gate B، وConsent Center) — لبناء ونشر المواقع وتطبيقات Flutter والـ APIs وأنظمة الأتمتة.",
+          tags: ["Rust / Tauri", "Cloudflare Workers", "13-Stage P0–P12", "Platform Conductor", "Encrypted Vault", "GitHub Actions"]
         },
         smartEngineer: {
           title: "المهندس الذكي (AI-Smart Engineer) — أتمتة المكتب الفني",
@@ -335,7 +335,7 @@ const translations = {
       heading: "About Eng. Osama El-Shimy (Osama Mohamed Fathy)",
       subheading: "Rust Language Engineer & Developer · Systems Architecture · Generative AI & Automation",
       bio1: "IT Systems Engineer, Rust Language Engineer & Developer, and Intelligent Automation Architect with 5+ years of experience across high-performance systems engineering, memory-safe Rust development, ERP integration (SAP, Odoo, Salesforce), cloud infrastructure, and autonomous AI agents.",
-      bio2: "Independent innovator behind 19 open-source GitHub repositories (including 8 modular engineering skill packs and 11 production AI/IoT systems) and five award-winning AI projects — three presented directly to Egyptian government ministers (Health, Youth & Sports, and Transport) — alongside a Local Winner title at NASA Space Apps Challenge 2025 (selected from 551 events worldwide) and active participation in Robotics, FinTech, IoT, and NVIDIA AI conferences.",
+      bio2: "Independent innovator behind 20 open-source GitHub repositories (including 8 modular engineering skill packs and 12 production AI/IoT systems led by OSS Work AI Software Factory) and five award-winning AI projects — three presented directly to Egyptian government ministers (Health, Youth & Sports, and Transport) — alongside a Local Winner title at NASA Space Apps Challenge 2025 (selected from 551 events worldwide) and active participation in Robotics, FinTech, IoT, and NVIDIA AI conferences.",
       location: "Cairo, Egypt",
       email: "ososama7979@gmail.com",
       phone: "+20 115 612 4827",
@@ -413,10 +413,10 @@ const translations = {
           tags: ["Traffic Prediction", "Egyptian Dialect NLP", "Smart Transit", "Cross-Platform", "RAG"]
         },
         oss: {
-          title: "OSS Work & OS_V1 Hybrid Model — Autonomous Desktop AI Agent",
-          award: "Local Winner, NASA Space Apps 2025 · 1st Place, AI Hackathon 2025 (260+ projects)",
-          desc: "Fully standalone desktop AI agent with its own interface and API-key gateway. Unlocks OS_V1, a hybrid LLM and decision-weighing engine that completed a full ERP system in 87 seconds. Operates via its own user account, learns via Reverse-Engineering Analysis (REA), generates video/images, handles 1M-token inputs/outputs, and features 6 vision modules simulating human eyes.",
-          tags: ["Autonomous Agent", "Hybrid Reasoning", "1M Context", "Reverse Engineering", "Computer Vision"]
+          title: "OSS Work — AI Software Factory (Platform Conductor & Autonomous Delivery)",
+          award: "Local Winner, NASA Space Apps 2025 · 1st Place, AI Hackathon 2025 (260+ projects) · Rust/Tauri + Cloudflare",
+          desc: "An integrated AI Software Factory behind a single chat window: a lightweight local Rust/Tauri agent (≤30 MB installer, ~200 MB idle RAM, zero Docker) connected to a serverless Cloudflare Workers core orchestrating a full software company of specialist agents (CEO, CTO, Architect, and discipline triads) across a 13-stage pipeline (P0–P12). Features one-time per-platform sign-in (API-first across NVIDIA NIM, Groq, Cloudflare Workers AI, Gemini & OpenRouter, browser-session second, manual handoff third), smart capability-slot substitution, adaptive platform adapters, encrypted device-keychain vault with time-boxed leases, isolated GitHub Actions sandboxes, and 3 human doors (Gate A, Gate B, Consent Center) — delivering websites, Flutter apps, APIs, data pipelines, and automation systems.",
+          tags: ["Rust / Tauri", "Cloudflare Workers", "13-Stage P0–P12", "Platform Conductor", "Encrypted Vault", "GitHub Actions"]
         },
         smartEngineer: {
           title: "AI-Smart Engineer — Technical Office Automation",

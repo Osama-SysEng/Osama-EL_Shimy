@@ -1,6 +1,6 @@
 ﻿// Osama AI — Comprehensive Intelligent Conversational Engine (Bilingual AR/EN)
 // Answers ANY question about Eng. Osama El-Shimy: Identity, Rust Language Engineering,
-// All 8 GitHub Skill Packs, All 11 GitHub Projects, Conferences (AI, Robotics, FinTech, IoT, NVIDIA),
+// All 8 GitHub Skill Packs, All 12 GitHub Projects (including OSS_Work), Conferences (AI, Robotics, FinTech, IoT, NVIDIA),
 // Career, Education, Awards, Certifications, and Direct WhatsApp/Email Dispatch.
 (function() {
   const OSAMA_PHONE = "201156124827";
@@ -98,14 +98,14 @@
         detailsEn: "National smart transit network unifying 7 transport modes and 500+ routes, predicting congestion 30 minutes ahead and reducing commuter wait times by 35%."
       },
       oss: {
-        nameAr: "OS_V1 & OSS Work",
-        nameEn: "OS_V1 Autonomous Hybrid Agent",
-        repo: "https://github.com/Osama-SysEng/Osama-EL_Shimy",
-        awardAr: "الفائز المحلي في تحدي ناسا لتطبيقات الفضاء NASA Space Apps 2025 (بين 551 حدثاً عالمياً) · المركز الأول بهاكاثون TIEC/Creativa (260+ مشروع)",
+        nameAr: "OSS Work — مصنع البرمجيات بالذكاء الاصطناعي (AI Software Factory)",
+        nameEn: "OSS Work — AI Software Factory",
+        repo: "https://github.com/Osama-SysEng/OSS_Work",
+        awardAr: "الفائز المحلي في تحدي ناسا لتطبيقات الفضاء NASA Space Apps 2025 · المركز الأول بهاكاثون TIEC/Creativa (260+ مشروع)",
         awardEn: "Local Winner at NASA Space Apps Challenge 2025 (551 global events) · 1st Place at Creativa/TIEC Hackathon (260+ teams)",
-        tech: "Autonomous Desktop Agent, Hybrid Reasoning, REA Engine, 1M Context, 6 Vision Modules",
-        detailsAr: "وكيل ذكاء اصطناعي مكتبي مستقل ونموذج هجين يولد أنظمة ERP متكاملة في 87 ثانية! يعمل بحساب تشغيلي خاص ووصول كامل للمتصفح والطرفية، مع محرك الهندسة العكسية REA لمعالجة 1M توكن ومراقبة الشاشة بـ 6 عدسات رؤية تحاكي عين الإنسان.",
-        detailsEn: "Desktop autonomous AI agent generating full ERPs in 87 seconds via hybrid reasoning, 1M token context, Reverse-Engineering Analysis (REA), and 6 vision lenses monitoring UI execution."
+        tech: "Rust/Tauri Agent, TypeScript, Cloudflare Workers, 13-Stage P0–P12, GitHub Actions, Encrypted Vault, NVIDIA NIM / Groq / Gemini",
+        detailsAr: "مصنع برمجيات متكامل يعمل خلف نافذة محادثة واحدة: وكيل محلي خفيف مبني بـ Rust/Tauri (مثبّت ≤ 30 ميجابايت، ~200 ميجابايت RAM، بدون Docker) متصل بنواة سحابية على Cloudflare Workers تدير شركة وكلاء متخصصين (CEO وCTO وArchitect وفرق ثلاثية) عبر 13 مرحلة (P0–P12) مع تقييم الاكتمال (0–100) وتجميد العقود (REA) وبوابات الأدلة. ينفّذ عبر API أولاً (NVIDIA NIM، Groq، Cloudflare Workers AI، OpenCode Zen، Gemini، OpenRouter) ثم المتصفح المحلي بتسجيل دخول مرة واحدة لكل منصة، مع الاستبدال الذكي للمنصات وخزنة مفاتيح مشفرة بمفاتيح الأجهزة وأذونات زمنية (12–72 ساعة) وتشغيل معزول في GitHub Actions (293 اختباراً ناجحاً و0 ثغرات أمنية).",
+        detailsEn: "An integrated AI Software Factory behind a single chat window: a lightweight local Rust/Tauri agent (≤30 MB installer, ~200 MB idle RAM, no Docker) connected to a serverless Cloudflare Workers core orchestrating specialist agents (CEO, CTO, Architect, and discipline triads) across a 13-stage pipeline (P0–P12). Supports one-time per-platform sign-in (API-first across NVIDIA NIM, Groq, Cloudflare AI, Gemini & OpenRouter, local browser second, manual handoff third), smart substitution, encrypted keychain vault with time-boxed leases, and isolated GitHub Actions sandboxes (293 passing tests, 0 security findings)."
       },
       smartEngineer: {
         nameAr: "المهندس الذكي (AI-Smart Engineer)",
@@ -252,7 +252,7 @@
 - الخبرة السابقة: مدير المكتب الفني لقطاع مشروعات القاهرة بشركة الغرابلي GIECO (2021-2024، 8 مشاريع قومية)، مدير تطوير تقني بمؤسسة الجملي التعليمية (2022-2023)، مهندس IT بشركة المراسم الدولية (2019-2021، 4 ترقيات في سنتين).
 - التعليم: بكالوريوس هندسة البرمجيات جامعة عين شمس 2026 (الأول على الدفعة بامتياز مع مرتبة الشرف)، وماجستير هندسة الروبوتات والذكاء الاصطناعي بمعهد ITI.
 - الجوائز: فائز محلي في NASA Space Apps 2025 (من 551 حدثاً)، المركز الأول في Google DevFest Egypt 2025 (طبيبي)، المركز الأول في مليون مبرمج مصري 2025 (اللعيب)، المركز الأول في AI Hackathon Creativa x TIEC (260+ مشروع)، أفضل أثر مجتمعي ITIDA/MCIT (مواصلاتي). عرض 3 مشاريع أمام وزراء الصحة والرياضة والنقل في مصر.
-- مستودعات GitHub (19 مستودعاً): 8 حزم مهارات (ai-core-skill, backend-data-skill, devops-infra-skill, security-quality-skill, fullstack-skill, iot-media-skill, methodology-skill, operations-skill) و11 مشروعاً (Tabeeby, Al-La-eeb, Mawasilati, Osama-EL_Shimy/OS_V1, AI-Smart-Engineer, Allamni-Apex, ai-smart-monitor, the-hr, Safety-Robot, AI-Fleet-Intelligence, Algeria-AI-Sales-Bot).
+- مستودعات GitHub (20 مستودعاً): 8 حزم مهارات (ai-core-skill, backend-data-skill, devops-infra-skill, security-quality-skill, fullstack-skill, iot-media-skill, methodology-skill, operations-skill) و12 مشروعاً (OSS_Work, Osama-EL_Shimy, Tabeeby, Al-La-eeb, Mawasilati, AI-Smart-Engineer, Allamni-Apex, ai-smart-monitor, the-hr, Safety-Robot, AI-Fleet-Intelligence, Algeria-AI-Sales-Bot).
 - المؤتمرات: مؤتمر الذكاء الاصطناعي، مؤتمر الروبوتات، مؤتمر تكنولوجيا المال FinTech، مؤتمر إنترنت الأشياء IoT، ومؤتمر شركة إنفيديا NVIDIA AI & GPU.
 - التواصل: واتساب/هاتف +201156124827، بريد ososama7979@gmail.com، GitHub: github.com/Osama-SysEng.
 أجب عن أي سؤال يسأله الزائر بدقة وود واحترافية بنفس لغة السائل (عربي أو إنجليزي).`;
@@ -338,11 +338,11 @@
         ? `🚍 **تطبيق ${p.nameAr}:**\n• **الجائزة:** ${p.awardAr}\n• **التقنيات:** ${p.tech}\n• **التفاصيل:** ${p.detailsAr}\n<button onclick="openProjectModal('mawasilati')" class="mt-2 px-3 py-1.5 rounded-lg bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs">🧪 تشغيل محاكي مواصلاتي</button>`
         : `🚍 **${p.nameEn}:**\n• **Honor:** ${p.awardEn}\n• **Stack:** ${p.tech}\n• **Details:** ${p.detailsEn}\n<button onclick="openProjectModal('mawasilati')" class="mt-2 px-3 py-1.5 rounded-lg bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs">🧪 Launch Mawasilati Simulator</button>`);
     }
-    if (matchesAny(['ناسا', 'nasa', 'space', 'os_v1', 'oss', 'هجين', '87'])) {
+    if (matchesAny(['ناسا', 'nasa', 'space', 'os_v1', 'oss', 'مصنع البرمجيات', 'software factory', 'platform conductor', 'cloudflare', 'tauri', 'p0-p12'])) {
       const p = osamaBrain.projects.oss;
       sections.push(useAr
-        ? `🚀 **مشروع ${p.nameAr}:**\n• **الجائزة:** ${p.awardAr}\n• **التقنيات:** ${p.tech}\n• **التفاصيل:** ${p.detailsAr}\n<button onclick="openProjectModal('oss')" class="mt-2 px-3 py-1.5 rounded-lg bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs">⚡ فتح طرفية OS_V1</button>`
-        : `🚀 **${p.nameEn}:**\n• **Award:** ${p.awardEn}\n• **Stack:** ${p.tech}\n• **Details:** ${p.detailsEn}\n<button onclick="openProjectModal('oss')" class="mt-2 px-3 py-1.5 rounded-lg bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs">⚡ Open OS_V1 Terminal</button>`);
+        ? `🏭 **${p.nameAr}:**\n• **الجائزة:** ${p.awardAr}\n• **المعمارية والتقنيات:** ${p.tech}\n• **الوصف الكامل:** ${p.detailsAr}\n🔗 [المستودع على GitHub (OSS_Work)](${p.repo})\n<button onclick="openProjectModal('oss')" class="mt-2 px-3 py-1.5 rounded-lg bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs">⚡ فتح محاكي OSS Work</button>`
+        : `🏭 **${p.nameEn}:**\n• **Award:** ${p.awardEn}\n• **Stack:** ${p.tech}\n• **Details:** ${p.detailsEn}\n🔗 [GitHub Repo (OSS_Work)](${p.repo})\n<button onclick="openProjectModal('oss')" class="mt-2 px-3 py-1.5 rounded-lg bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs">⚡ Open OSS Work Simulator</button>`);
     }
     if (matchesAny(['the-hr', 'the hr', 'hr', 'موارد بشرية', 'توظيف', 'بيومتر', 'رواتب', 'اسمنت', 'أسمنت'])) {
       const p = osamaBrain.projects.theHr;
@@ -376,8 +376,8 @@
     if (matchesAny(['مشاريع', 'ابتكارات', 'انجازات', 'إنجازات', 'اعمال', 'أعمال', 'projects', 'portfolio', 'built', 'work']) && sections.length === 0) {
       if (useAr) {
         sections.push(
-          `⚡ **أبرز المشاريع والابتكارات (11 مشروعاً على GitHub):**\n` +
-          `1. 🚀 **OS_V1 & OSS Work** — فائز محلي في ناسا 2025 (يبني ERP في 87 ثانية).\n` +
+          `⚡ **أبرز المشاريع والابتكارات (12 مشروعاً على GitHub):**\n` +
+          `1. 🏭 **OSS Work (AI Software Factory)** — مصنع برمجيات بـ Rust/Tauri + Cloudflare Workers وخط 13 مرحلة P0–P12 (فائز محلي في ناسا 2025).\n` +
           `2. 🩺 **طبيبي Tabeeby** — الأول في Google DevFest (عُرض على وزير الصحة).\n` +
           `3. ⚽ **اللعّيب Al-La'eeb** — الأول في مليون مبرمج (عُرض على وزير الرياضة).\n` +
           `4. 🚍 **مواصلاتي Mawasilati** — أفضل أثر مجتمعي ITIDA (عُرض على وزير النقل).\n` +
@@ -387,8 +387,8 @@
         );
       } else {
         sections.push(
-          `⚡ **Key Innovations (11 GitHub Projects):**\n` +
-          `1. 🚀 **OS_V1 & OSS Work** — NASA Space Apps 2025 Local Winner (builds ERPs in 87s).\n` +
+          `⚡ **Key Innovations (12 GitHub Projects):**\n` +
+          `1. 🏭 **OSS Work (AI Software Factory)** — Rust/Tauri + Cloudflare Workers 13-stage P0–P12 software factory (NASA Space Apps 2025 Local Winner).\n` +
           `2. 🩺 **Tabeeby** — 1st at Google DevFest (presented to Minister of Health).\n` +
           `3. ⚽ **Al-La'eeb** — 1st at 1M Programmers (presented to Minister of Youth & Sports).\n` +
           `4. 🚍 **Mawasilati** — Best Social Impact ITIDA (presented to Minister of Transport).\n` +
@@ -423,7 +423,7 @@
           `• **العمل الحالي:** ${osamaBrain.identity.currentRoleAr}.\n` +
           `• **المقر والخبرة:** ${osamaBrain.identity.locationAr} · ${osamaBrain.identity.experienceYears}.\n` +
           `• **التميز الأكاديمي:** الأول على الدفعة بامتياز مع مرتبة الشرف (هندسة البرمجيات — جامعة عين شمس 2026)، وماجستير هندسة الروبوتات والذكاء الاصطناعي في معهد ITI.\n` +
-          `• **الإنجازات:** فائز محلي في تحدي ناسا 2025، و3 مشاريع عُرضت أمام وزراء مصر، ومطور 19 مستودعاً مفتوح المصدر على GitHub (تشمل لغة Rust و8 حزم مهارات و11 مشروعاً).`
+          `• **الإنجازات:** فائز محلي في تحدي ناسا 2025، و3 مشاريع عُرضت أمام وزراء مصر، ومطور 20 مستودعاً مفتوح المصدر على GitHub (تشمل لغة Rust و8 حزم مهارات و12 مشروعاً أبرزها OSS_Work).`
         );
       } else {
         sections.push(
@@ -432,7 +432,7 @@
           `• **Current Position:** ${osamaBrain.identity.currentRoleEn}.\n` +
           `• **Location & Experience:** ${osamaBrain.identity.locationEn} · 5+ years since 2019.\n` +
           `• **Education:** 1st in class with honors (BSc Software Engineering, Ain Shams University 2026) & MSc in Robotics & AI at ITI.\n` +
-          `• **Track Record:** NASA Space Apps 2025 Local Winner, 3 AI platforms presented to Egyptian Ministers, 19 open-source GitHub repositories.`
+          `• **Track Record:** NASA Space Apps 2025 Local Winner, 3 AI platforms presented to Egyptian Ministers, 20 open-source GitHub repositories.`
         );
       }
     }
@@ -503,7 +503,7 @@
       return `أهلاً بك! أنا **مساعد أسامة الذكي** المطور للإجابة عن أي سؤال يخص **المهندس أسامة محمد فتحي (أسامة الشيمي)**.\n\n` +
              `بخصوص استفسارك: **"${query}"**، إليك نبذة شاملة تغطي ملفه الهندسي:\n` +
              `• 🦀 **الهندسة والبرمجة:** مهندس نظم تكنولوجيا معلومات، **مهندس ومطور في لغة راست (Rust) نفسها**، ومعماري ذكاء اصطناعي وأتمتة بخبرة +5 سنوات.\n` +
-             `• 🐙 **إضافات GitHub:** لديه 19 مستودعاً تشمل **8 حزم مهارات هندسية** (AI Core, Backend/Data, DevOps, Security/SEO, Full-Stack/ERP, IoT/3D, Methodology, Operations/Polyglot) و11 مشروعاً.\n` +
+             `• 🐙 **إضافات GitHub:** لديه 20 مستودعاً تشمل **8 حزم مهارات هندسية** (AI Core, Backend/Data, DevOps, Security/SEO, Full-Stack/ERP, IoT/3D, Methodology, Operations/Polyglot) و12 مشروعاً أبرزها **OSS_Work**.\n` +
              `• 🏆 **الجوائز:** فائز محلي في **NASA Space Apps 2025**، وعرض 3 ابتكارات أمام وزراء الصحة والرياضة والنقل في مصر.\n` +
              `• 📸 **المؤتمرات:** مشاركات في مؤتمرات الذكاء الاصطناعي، الروبوتات، تكنولوجيا المال (FinTech)، إنترنت الأشياء (IoT)، ومؤتمر **NVIDIA**.\n\n` +
              `يمكنك سؤالي بتفصيل أكثر عن أي نقطة أو مراسلته مباشرة الآن:` +
@@ -512,7 +512,7 @@
     return `Welcome! I am **Osama AI**, ready to answer any question about **Eng. Osama Mohamed Fathy (Osama El-Shimy)**.\n\n` +
            `Regarding **"${query}"**, here is his complete profile summary:\n` +
            `• 🦀 **Engineering Role:** IT Systems Engineer, **Rust Language Engineer & Developer**, and AI & Intelligent Automation Architect (5+ years experience).\n` +
-           `• 🐙 **GitHub Additions:** 19 public repositories featuring **8 open-source Skill Packs** and 11 AI/IoT/Enterprise projects.\n` +
+           `• 🐙 **GitHub Additions:** 20 public repositories featuring **8 open-source Skill Packs** and 12 AI/IoT/Enterprise projects led by **OSS_Work**.\n` +
            `• 🏆 **Recognition:** NASA Space Apps 2025 Local Winner & 3 innovations presented to Egyptian Ministers.\n` +
            `• 📸 **Conferences:** AI, Robotics, FinTech, IoT, and NVIDIA GPU/AI Conferences.\n\n` +
            `Ask me anything specific or reach out directly below:` +

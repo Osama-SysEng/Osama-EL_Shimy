@@ -271,14 +271,14 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     oss: {
       ar: [
-        { step: "1. استيعاب المتطلبات والهندسة العكسية", desc: "تحليل مستندات العمل وقواعد البيانات عبر محرك الهندسة العكسية REA." },
-        { step: "2. التفكير الهجين والتوليد الذاتي", desc: "توزيع مهام البناء بين نموذج لغوي ومحرك ترجيح قرارات يولد نظام ERP في 87 ثانية." },
-        { step: "3. التشغيل الذاتي والمراقبة البصرية", desc: "تنفيذ الأوامر، فحص الكود واختباره عبر 6 عدسات رؤية تحاكي عين المطور البشري." }
+        { step: "1. الاستيعاب والتخطيط (P0–P3 & Intake Score)", desc: "يقيم وكيل CEO اكتمال الفكرة (0–100) ويستكمل المتطلبات ثم يجمد Architect العقود وينشر CTO خطة الربط في Consent Center." },
+        { step: "2. قائد المنصات والتنفيذ (P4–P9 & Vault)", desc: "تسجيل دخول مرة واحدة لكل منصة، تنفيذ API أولاً (NVIDIA NIM، Groq، Cloudflare AI، Gemini) أو متصفح Rust/Tauri، وبناء معزول في GitHub Actions." },
+        { step: "3. بوابات الأدلة والنشر (Evidence Gates P10–P12)", desc: "اختبارات قبول وبوابة أمان قبل النشر، تسليم المستودع والرابط الحي وملف ZIP/APK، وإعداد منشور LinkedIn عند Gate B." }
       ],
       en: [
-        { step: "1. Requirements Ingestion & REA", desc: "Disassembles business specs and schemas via Reverse-Engineering Analysis (REA)." },
-        { step: "2. Hybrid Reasoning & ERP Generation", desc: "Pairs LLM context with discrete decision weighting to build full ERPs in 87s." },
-        { step: "3. Autonomous Execution & Vision Testing", desc: "Executes OS terminal, browses docs, and validates UI with 6 vision modules." }
+        { step: "1. CEO Intake & Contract Freeze (P0–P3)", desc: "CEO scores prompt completeness (0–100), Architect freezes schemas/contracts, and CTO publishes the connection plan in Consent Center." },
+        { step: "2. Platform Conductor Execution (P4–P9)", desc: "One-time per-platform sign-in; API-first (NVIDIA NIM, Groq, Cloudflare AI, Gemini) then local Rust/Tauri browser path, plus isolated GitHub Actions builds." },
+        { step: "3. Evidence Gates & Delivery (P10–P12)", desc: "Every stage requires attached test/URL/screenshot evidence; delivers live URL, GitHub repo, ZIP/APK, and Gate B LinkedIn package." }
       ]
     }
   };
@@ -348,7 +348,7 @@ document.addEventListener('DOMContentLoaded', () => {
       tabeeby: 'Tabeeby',
       laeeb: 'Al-La-eeb',
       mawasilati: 'Mawasilati',
-      oss: 'Osama-EL_Shimy',
+      oss: 'OSS_Work',
       smartEngineer: 'AI-Smart-Engineer',
       allamni: 'Allamni-Apex',
       smartMonitor: 'ai-smart-monitor',
@@ -407,17 +407,17 @@ document.addEventListener('DOMContentLoaded', () => {
       modalSimulatorContainer.innerHTML = `
         <div class="mt-4 p-4 rounded-2xl bg-purple-950/30 border border-purple-500/40 space-y-3">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-bold text-purple-300">🤖 طرفية تشغيل الوكيل المكتبي OS_V1 Autonomous Terminal</span>
-            <span class="text-[10px] px-2 py-0.5 rounded bg-purple-500/20 text-purple-300 font-mono">NASA Winner Spec</span>
+            <span class="text-xs font-bold text-purple-300">🏭 محاكي مصنع البرمجيات OSS Work (AI Software Factory · P0–P12)</span>
+            <span class="text-[10px] px-2 py-0.5 rounded bg-purple-500/20 text-purple-300 font-mono">Rust/Tauri + Cloudflare Core</span>
           </div>
-          <p class="text-xs text-slate-300">اختر أمر التوليد وشاهد الوكيل يبني النظام ذاتياً بالهندسة العكسية:</p>
+          <p class="text-xs text-slate-300">اختبر مسار العمل داخل OSS Work من تقييم الفكرة وحتى بوابات الأدلة والنشر:</p>
           <div class="flex flex-wrap gap-2">
-            <button onclick="runOssSim('erp-finance')" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-purple-900 text-xs text-slate-200 border border-slate-700 transition">بناء وحدة مالية ومحاسبية كاملة (87s)</button>
-            <button onclick="runOssSim('reverse-db')" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-purple-900 text-xs text-slate-200 border border-slate-700 transition">الهندسة العكسية لمخطط قاعدة بيانات ضخمة</button>
-            <button onclick="runOssSim('vision-audit')" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-purple-900 text-xs text-slate-200 border border-slate-700 transition">فحص الشاشة بصرياً وصيد الأخطاء البرمجية</button>
+            <button onclick="runOssSim('ceo-intake')" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-purple-900 text-xs text-slate-200 border border-slate-700 transition">تقييم CEO (P0–P3) وتجميد العقود</button>
+            <button onclick="runOssSim('conductor-switch')" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-purple-900 text-xs text-slate-200 border border-slate-700 transition">تبديل المنصات الذكي (API-First + Vault)</button>
+            <button onclick="runOssSim('evidence-gate')" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-purple-900 text-xs text-slate-200 border border-slate-700 transition">فحص GitHub Actions وبوابة الأدلة (P10–P12)</button>
           </div>
           <div id="oss-sim-output" class="p-3 rounded-xl bg-slate-950 border border-slate-800 text-xs text-emerald-400 font-mono min-h-[70px] flex items-center justify-center">
-            اختر أمراً لتشغيل طرفية OS_V1 الفورية...
+            اختر مرحلة لتشغيل محاكي OSS Work AI Software Factory...
           </div>
         </div>
       `;
@@ -477,17 +477,17 @@ document.addEventListener('DOMContentLoaded', () => {
   window.runOssSim = function(command) {
     const out = document.getElementById('oss-sim-output');
     if (!out) return;
-    out.innerHTML = `<span class="text-purple-400">⚡ OS_V1 Terminal: Executing prompt '${command}' across 6 vision lenses...</span>`;
+    out.innerHTML = `<span class="text-purple-400">⚡ OSS Work Core: Running stage '${command}' across Rust/Tauri &amp; Cloudflare Workers...</span>`;
     setTimeout(() => {
       out.innerHTML = `
         <div class="w-full text-left font-mono space-y-1" dir="ltr">
-          <p class="text-emerald-400">[OS_V1 Engine] REA Analysis Complete (Time: 2.1s)</p>
-          <p class="text-slate-300">> Generating microservices architecture (FastAPI + PostgreSQL)...</p>
-          <p class="text-slate-300">> Auto-writing 18 CRUD endpoints & data validation schemas...</p>
-          <p class="text-cyan-400">> 6 Vision Modules: Zero UI visual anomalies detected. ERP ready in 87 seconds!</p>
+          <p class="text-emerald-400">[OSS Work · ${command}] Pipeline P0–P12 Active (293/293 tests passing)</p>
+          <p class="text-slate-300">&gt; CEO Intake Score: 92/100 · Architect contracts frozen · Encrypted Vault lease active</p>
+          <p class="text-slate-300">&gt; Model Router: NVIDIA NIM -&gt; Groq -&gt; Cloudflare AI | GitHub Actions Sandbox: 0 security findings</p>
+          <p class="text-cyan-400">&gt; Evidence Gate Passed: Live URL + Repo + ZIP/APK + Gate B LinkedIn package ready!</p>
         </div>
       `;
-    }, 1000);
+    }, 900);
   };
 
   window.runMawasilatiSim = function(scenario) {
