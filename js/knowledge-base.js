@@ -164,9 +164,9 @@ window.OSAMA_KNOWLEDGE_BASE = [
   {
     id: "skill_packs",
     category: "skills",
-    tags: ["مهارات", "حزم", "skill", "skills", "ai-core-skill", "backend-data-skill", "devops-infra-skill", "security-quality-skill", "fullstack-skill", "iot-media-skill", "methodology-skill", "operations-skill", "docker", "fastapi", "flutter", "react", "supabase", "postgres", "rea"],
-    titleAr: "حزم المهارات الـ 8 المفتوحة المصدر على GitHub",
-    titleEn: "8 Open-Source Engineering Skill Packs on GitHub",
+    tags: ["مهارات", "حزم", "skill", "skills", "ai-core-skill", "backend-data-skill", "devops-infra-skill", "security-quality-skill", "fullstack-skill", "iot-media-skill", "methodology-skill", "operations-skill", "shipproof-skill", "speed-engineer-skill", "re-absolute", "docker", "fastapi", "flutter", "react", "supabase", "postgres", "rea"],
+    titleAr: "حزم المهارات الـ 11 المفتوحة المصدر على GitHub",
+    titleEn: "11 Open-Source Engineering Skill Packs on GitHub",
     url: "https://github.com/Osama-SysEng",
     ar: "نشر المهندس أسامة 11 حزمة مهارات هندسية مفتوحة المصدر على GitHub: (1) ai-core-skill: وكلاء AI، RAG، رؤية حاسوبية، NLP عربي، استنتاج محلي، تشغيل نظام مستقل. (2) backend-data-skill: FastAPI، SQLAlchemy، Alembic، pytest، PostgreSQL، TimescaleDB، Redis، الخوارزميات والرياضيات. (3) devops-infra-skill: Docker، CI/CD، Edge Deploy، Cloudflare، VPS، الشبكات والسيرفرات ومراكز البيانات والمراقبة. (4) security-quality-skill: Secrets، JWT/RBAC، CodeQL، الخصوصية، الاختبارات، مراجعة الكود، SEO، تقليل الكمون. (5) fullstack-skill: Flutter، React/Next، Dashboards، ERP، Excel/PowerQuery، SPSS، PowerBI، Supabase. (6) iot-media-skill: Arduino، الحساسات، الروبوتات، التصميم التفاعلي و3D. (7) methodology-skill: Spec-driven Build، OS Transformation، Reverse Engineer Anything (REA)، Craft Anything. (8) operations-skill: التحكم بالمستندات والاستيراد، واللغات المتعددة (Rust، Python، C#، Dart، SQL، R). (9) shipproof-skill: ShipProof لإدارة الإنهاء والإثبات وتتبع الأدلة. (10) speed-engineer-skill: Speed Engineer لأداء متدرج بقياس حقيقي. (11) re-absolute: RE Absolute للهندسة العكسية وإعادة البناء الصادق.",
     en: "Osama published 11 open-source engineering skill packs on GitHub: (1) ai-core-skill (RAG, CV, Arabic NLP, Local Inference, OS Runtime), (2) backend-data-skill (FastAPI, SQLAlchemy, Alembic, pytest, PostgreSQL, TimescaleDB, Redis, Algorithms), (3) devops-infra-skill (Docker, CI/CD, Cloudflare, VPS, Networking, Servers, Datacenter, Observability), (4) security-quality-skill (Secrets, JWT/RBAC, CodeQL, Testing, Review, SEO, Latency), (5) fullstack-skill (Flutter, React/Next, ERP, Excel/PowerQuery, SPSS, PowerBI, Supabase), (6) iot-media-skill (Arduino, Sensors, Robotics, Live Design & 3D), (7) methodology-skill (Spec-driven Build, OS Transformation, REA, Craft Anything), and (8) operations-skill (Document control + Polyglot Rust, Python, C#, Dart, SQL, R). (9) shipproof-skill (ShipProof for finish/prove, evidence ledgers, and traceability). (10) speed-engineer-skill (tiered performance with a real measurement contract). (11) re-absolute (reverse engineering and honest rebuilds)."
@@ -206,7 +206,7 @@ window.OSAMA_KNOWLEDGE_BASE = [
       .trim();
   }
 
-  window.retrieveOsamaContext = function(query, topK = 5) {
+  window.retrieveOsamaContext = function(query, topK = 5, minScore = 0) {
     const normQuery = normalizeText(query);
     const tokens = normQuery.split(/\s+/).filter(t => t.length >= 2);
     const docs = window.OSAMA_KNOWLEDGE_BASE || [];
@@ -229,7 +229,7 @@ window.OSAMA_KNOWLEDGE_BASE = [
     });
 
     scored.sort((a, b) => b.score - a.score);
-    const hits = scored.filter(s => s.score > 0).slice(0, topK);
+    const hits = scored.filter(s => s.score >= minScore && s.score > 0).slice(0, topK);
     return hits.map(h => h.doc);
   };
 })();

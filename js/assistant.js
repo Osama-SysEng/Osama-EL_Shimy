@@ -11,7 +11,7 @@
 
   // Optional: Deploy worker/osama-ai-proxy.js on Cloudflare Workers and paste your public *.workers.dev URL here
   // so every visitor gets live Groq/Gemini/OpenRouter inference with zero client-side key exposure.
-  const DEFAULT_PROXY_URL = "";
+  const DEFAULT_PROXY_URL = "https://osama-ai-proxy.valley-crane.workers.dev/";
 
   const conversationHistory = [];
   let selectedProvider = localStorage.getItem('osama_ai_provider') || 'auto';
@@ -67,15 +67,50 @@
     `;
   }
 
+  // Intent detection: keep general writing/answering away from profile context.
+  const OPPORTUNITY_RE = /(فرصة\s*عمل|وظيفة|توظيف|تعاون|شراكة|استشاري|مقاول|عرض\s*عمل|أرغب\s*في\s*العمل|أحتاج\s*مساعد|hire|job|opportunit|collaborat|contract|consult|freelance)/i;
+  const PROFILE_RE = /(من\s*هو|من\s*أنت|مقدمة|بروفايل|نبذة|من\s*هو\s*المهندس|who\s+is|about\s+osama|tell\s+me\s+about\s+osama|introduce\s+me\s+to\s+osama)/i;
+  const CONTEXT_RE = /(مؤتمر|مؤتمرات|nvidia|robotics|fintech|iot|مسيرة|خبرة|جوائز|education|career|award)/i;
+  const PROJECT_RE = /(OSS\s*Work|OS_V1|Tabeeby|طبيبي|Al-La'eeb|اللعيب|Al Laeeb|اللعّيب|Mawasilati|مواصلاتي|AI-Smart\s*Engineer|المهندس\s*الذكي|Allamni|علّمني|AI-Smart\s*Monitor|المراقب\s*الذكي|The\s*H\.R|Safety\s*Robot|روبوت\s*الأمان|AI\s*Fleet|ذكاء\s*الأساطيل|Algeria\s*AI\s*Sales|Algeria|shipproof|ship\s*proof|speed-engineer|speed\s*engineer|re-absolute|RE\s*Absolute|الهندسة\s*العكسية|skill\s*pack|حزم\s*المهارات|المشاريع|مشروع)/i;
+  const ALL_PROJECTS_RE = /(كل\s*المشاريع|جميع\s*المشاريع|مشاريعك|مشاريعه|all\s*projects|list\s*projects|portfolio|showcase)/i;
+  const ALL_SKILLS_RE = /(حزم\s*المهارات|مهارات\s*GitHub|skill\s*packs|skill\s*pack)/i;
+
+  function detectIntent(query) {
+    const q = (query || '').toLowerCase();
+    if (ALL_PROJECTS_RE.test(q)) return 'all_projects';
+    if (ALL_SKILLS_RE.test(q)) return 'all_skills';
+    if (OPPORTUNITY_RE.test(q)) return 'opportunity';
+    if (PROFILE_RE.test(q) || CONTEXT_RE.test(q)) return 'profile';
+    if (PROJECT_RE.test(q)) return 'project';
+    return 'general';
+  }
+
+  function buildGeneralSystemPrompt(useAr) {
+    return `You are "OS_Assistant" (OS_A), a general-purpose AI assistant for Eng. Osama Mohamed Fathy (أسامة الشيمي / Osama EL_Shimy) on his portfolio platform.
+You can answer any question and write any draft: explanations, translations, summaries, code, plans, messages, marketing copy, and more. Default to a direct, useful answer in the visitor's language (${useAr ? 'Arabic' : 'English'}).
+You may mention that you are the assistant for Eng. Osama, but do not turn a general request into a biography. Do not invent facts, credentials, or projects about him. If the user explicitly asks about him, hiring, collaboration, or a work opportunity, answer from the verified training context when it is provided; otherwise say what is verified and ask one clarifying question.
+Keep answers concise and practical. For simple requests, produce a useful answer immediately; ask one short clarifying question only when the answer would otherwise be unusable.`;
+  }
+
   // Build RAG-grounded System Prompt for any external LLM Provider
-  function buildRagSystemPrompt(query, useAr) {
-    const docs = window.retrieveOsamaContext ? window.retrieveOsamaContext(query, 5) : [];
+  function buildRagSystemPrompt(query, useAr, intent = 'profile') {
+    const docs = window.retrieveOsamaContext ? window.retrieveOsamaContext(query, intent === 'opportunity' ? 5 : 4, 4) : [];
+    if (!docs.length) return buildGeneralSystemPrompt(useAr);
     const contextText = docs.map(d => `[${d.titleEn} | ${d.url}]\n${useAr ? d.ar : d.en}`).join('\n\n');
 
+    const intentInstruction = {
+      profile: 'Answer who he is, with his strongest verified proof points, scope, and a natural next step. Do not list every project unless asked.',
+      project: 'Answer the specific project or skill pack. Use only the most relevant context, explain what it does and its strongest proof point, and offer a link or simulator when relevant.',
+      opportunity: 'This is a hiring/collaboration/opportunity request. Give a confident, specific, evidence-based pitch: who he is, the strongest proof points, what he builds, the most relevant experience, and a clear next step. Include WhatsApp/email next steps.',
+      all_projects: 'Use the full project index and do not invent extras. Group or list the projects accurately.',
+      all_skills: 'Use the full skill-pack index and do not invent extras.'
+    }[intent] || 'Answer using the verified context only.';
+
     return `You are "OS_Assistant" (OS_A), the intelligent assistant for Eng. Osama Mohamed Fathy (أسامة الشيمي / Osama EL_Shimy) on his portfolio platform.
-You are a general-purpose AI assistant: you can answer any question and write any draft (explanations, translations, summaries, code, plans, messages, marketing copy, and more). Your authoritative persona is the intelligent assistant for Osama; use the verified context below for facts about him, his 23 GitHub repositories, 11 projects, 11 skill packs, career, awards, conferences, and marketing.
+You are a general-purpose AI assistant: you can answer any question and write any draft. Your authoritative persona is the intelligent assistant for Osama; use the verified context below for facts about him, his 23 GitHub repositories, 11 projects, 11 skill packs, career, awards, conferences, and marketing.
 Help every visitor accurately, warmly, and concisely in the visitor's language (${useAr ? 'Arabic' : 'English'}).
-When the question is about Osama, hiring, collaboration, or a work opportunity, give a confident, specific, evidence-based pitch: who he is, the strongest proof points, what he builds, the most relevant experience, and a clear next step. Do not invent credentials, results, or claims; if something is not in the verified context, say what is verified and ask one clarifying question.
+Intent: ${intent}. ${intentInstruction}
+Do not invent credentials, results, or claims; if something is not in the verified context, say what is verified and ask one clarifying question.
 Always rely ONLY on the verified training context for facts about Osama (derived from his 23 GitHub repositories, OSS Work Brief, Rust expertise, career, and conferences). Include relevant GitHub links when helpful, and encourage visitors who want to collaborate or hire Osama to use WhatsApp (+20 115 612 4827) or Email (${OSAMA_EMAIL}).
 
 === VERIFIED TRAINING CONTEXT (RAG) ===
@@ -98,7 +133,8 @@ ${contextText}`;
     });
     if (!res.ok) return null;
     const data = await res.json();
-    return data && data.reply ? { text: data.reply, source: `☁️ Worker (${data.provider || 'LLM'}) + RAG` } : null;
+    const usesRag = systemPrompt.includes('=== VERIFIED TRAINING CONTEXT');
+    return data && data.reply ? { text: data.reply, source: `☁️ Worker (${data.provider || 'LLM'})${usesRag ? ' + RAG' : ''}` } : null;
   }
 
   // Provider 2: Groq (Llama 3.3 70B Versatile)
@@ -123,14 +159,14 @@ ${contextText}`;
     return text ? { text, source: '⚡ Groq Llama 3.3 + RAG' } : null;
   }
 
-  // Provider 3: Google Gemini (2.5 Flash)
+  // Provider 3: Google Gemini (3.5 Flash Lite)
   async function callGemini(query, systemPrompt) {
-    if (!providerSecret || !providerSecret.startsWith('AIza')) return null;
+    if (!providerSecret) return null;
     const contents = [
       ...conversationHistory.slice(-6).map(m => ({ role: m.role === 'assistant' ? 'model' : 'user', parts: [{ text: m.content }] })),
       { role: 'user', parts: [{ text: query }] }
     ];
-    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(providerSecret)}`, {
+    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(providerSecret)}`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
@@ -141,7 +177,7 @@ ${contextText}`;
     if (!res.ok) return null;
     const data = await res.json();
     const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-    return text ? { text, source: '✨ Gemini 2.5 Flash + RAG' } : null;
+    return text ? { text, source: '✨ Gemini 3.5 Flash Lite + RAG' } : null;
   }
 
   // Provider 4: OpenRouter Free Llama 3.3 70B
@@ -187,7 +223,27 @@ ${contextText}`;
     return `Hello, I am OS_A, the intelligent assistant for Eng. Osama El-Shimy. I can help with any question or writing task: explanations, translations, summaries, code, plans, messages, marketing copy, and more. When the question is about Osama or a work/collaboration opportunity, I answer with brief evidence from his trained profile and suggest the next step. What do you need?`;
   }
 
-  function composeTrainedRagResponse(query, useAr) {
+  function composeTrainedRagResponse(query, useAr, intent = 'profile') {
+    if (intent === 'general') {
+      return { text: composeGeneralResponse(query, useAr), source: useAr ? '🧠 OS_A مساعد عام' : '🧠 OS_A general assistant' };
+    }
+    if (intent === 'all_skills') {
+      const packs = [
+        ['ai-core-skill', 'ذكاء الاصطناعي والوكلاء'], ['backend-data-skill', 'الخلفية والبيانات'],
+        ['devops-infra-skill', 'السحابة والشبكات'], ['security-quality-skill', 'الأمن والجودة'],
+        ['fullstack-skill', 'الواجهات وERP'], ['iot-media-skill', 'الروبوتات وIoT والـ 3D'],
+        ['methodology-skill', 'المنهجيات والهندسة العكسية'], ['operations-skill', 'العمليات وتعدد اللغات'],
+        ['shipproof-skill', 'ShipProof — الإنهاء والإثبات'], ['speed-engineer-skill', 'Speed Engineer — الأداء'],
+        ['re-absolute', 'RE Absolute — الهندسة العكسية']
+      ];
+      const list = packs.map(([id, label], i) => `${i + 1}. **${label}** — [${id}](https://github.com/Osama-SysEng/${id})`).join('\n');
+      return {
+        text: useAr
+          ? `🛠️ **حزم المهارات الـ 11 المدربة على GitHub:**\n\n${list}\n\nاسألني عن تفاصيل أي حزمة باسمها!`
+          : `🛠️ **All 11 GitHub Skill Packs:**\n\n${list}\n\nAsk me for the details of any pack by name!`,
+        source: useAr ? '🧠 فهرس حزم المهارات' : '🧠 Skill-pack index'
+      };
+    }
     const q = query.toLowerCase();
     const matchesAny = (words) => words.some(w => q.includes(w));
     const hits = window.retrieveOsamaContext ? window.retrieveOsamaContext(query, 3) : [];
@@ -242,15 +298,16 @@ ${contextText}`;
   // Multi-Provider Orchestrator
   async function generateAssistantReply(query) {
     const useAr = detectQueryIsArabic(query) || (!/[a-z]{3,}/.test(query) && getActiveLang() === 'ar');
-    const systemPrompt = buildRagSystemPrompt(query, useAr);
-    const wantsContactCard = /رسال|تواصل|واتس|ايميل|بريد|contact|whatsapp|hire|email/i.test(query);
+    const intent = detectIntent(query);
+    const systemPrompt = intent === 'general' ? buildGeneralSystemPrompt(useAr) : buildRagSystemPrompt(query, useAr, intent);
+    const wantsContactCard = intent === 'opportunity' || /رسال|تواصل|واتس|ايميل|بريد|contact|whatsapp|hire|email/i.test(query);
 
     const tryProviders = async (list) => {
       for (const fn of list) {
         try {
           const res = await fn(query, systemPrompt);
           if (res && res.text) {
-            if (wantsContactCard && !res.text.includes('wa.me/')) {
+            if (intent === 'opportunity' || (wantsContactCard && !res.text.includes('wa.me/'))) {
               res.text += '\n' + generateDispatchCard(query, useAr);
             }
             return res;
@@ -263,7 +320,9 @@ ${contextText}`;
     };
 
     let result = null;
-    if (selectedProvider === 'proxy') result = await tryProviders([callWorkerProxy]);
+    if (intent === 'all_projects' || intent === 'all_skills') {
+      result = composeTrainedRagResponse(query, useAr, intent);
+    } else if (selectedProvider === 'proxy') result = await tryProviders([callWorkerProxy]);
     else if (selectedProvider === 'groq') result = await tryProviders([callGroq]);
     else if (selectedProvider === 'gemini') result = await tryProviders([callGemini]);
     else if (selectedProvider === 'openrouter') result = await tryProviders([callOpenRouter]);
@@ -273,7 +332,7 @@ ${contextText}`;
     }
 
     if (!result) {
-      result = composeTrainedRagResponse(query, useAr);
+      result = composeTrainedRagResponse(query, useAr, intent);
     }
 
     conversationHistory.push({ role: 'user', content: query });

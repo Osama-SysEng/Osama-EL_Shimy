@@ -59,14 +59,14 @@ export default {
         }
       }
 
-      // 2. Try Google Gemini (2.5 Flash) if configured
+      // 2. Try Google Gemini (3.5 Flash Lite) if configured
       if (env.GEMINI_API_KEY) {
         const contents = messages.map(m => ({
           role: m.role === "assistant" ? "model" : "user",
           parts: [{ text: m.content }]
         }));
         const res = await fetch(
-          `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${env.GEMINI_API_KEY}`,
+          `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${env.GEMINI_API_KEY}`,
           {
             method: "POST",
             headers: { "Content-Type": "application/json" },

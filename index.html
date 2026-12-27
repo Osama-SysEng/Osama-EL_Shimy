@@ -36,8 +36,8 @@
   <!-- Three.js CDN for 3D interactive graphics -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <!-- Custom Styles -->
-  <link rel="stylesheet" href="css/styles.css">
-  <link rel="stylesheet" href="css/design.css">
+  <link rel="stylesheet" href="css/styles.css?v=13">
+  <link rel="stylesheet" href="css/design.css?v=13">
   
   <script>
     tailwind.config = {
@@ -1861,7 +1861,10 @@
     <!-- Chat Header -->
     <div class="p-3.5 bg-slate-900/95 border-b border-slate-800 flex items-center justify-between">
       <div class="flex items-center gap-3">
-        <div class="os-avatar">OS_A</div>
+        <div class="os-avatar relative overflow-hidden">
+          <img src="assets/images/osama-avatar.jpg" alt="OS_A" class="h-full w-full object-cover">
+          <span class="absolute bottom-0 right-0 rounded-full border border-white/70 bg-[#0b6b63] px-1 py-0.5 text-[8px] font-bold text-white">OS_A</span>
+        </div>
         <div>
           <h4 class="text-sm font-bold text-white flex items-center gap-1.5" data-i18n="assistant.title">
             OS_Assistant (OS_A)
@@ -1891,7 +1894,7 @@
         <option value="pollinations">Pollinations Free (Zero-Key Live LLM)</option>
         <option value="proxy">Cloudflare Worker Proxy URL (موصى به للموقع)</option>
         <option value="groq">Groq API (Llama 3.3 70B)</option>
-        <option value="gemini">Google Gemini (2.5 Flash)</option>
+        <option value="gemini">Google Gemini (3.5 Flash Lite)</option>
         <option value="openrouter">OpenRouter (Llama 3.3 70B Free)</option>
       </select>
       <input id="ai-provider-secret" type="text" placeholder="اختياري: رابط Worker Proxy أو مفتاح API (يُحفظ في متصفحك فقط)" class="w-full px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-white text-[11px] focus:outline-none focus:border-cyan-400">
@@ -1969,10 +1972,10 @@
   <div id="toast-notification" class="fixed bottom-6 left-6 z-50 glass-panel border border-cyan-500 px-4 py-2.5 rounded-xl text-xs font-semibold text-cyan-300 shadow-2xl opacity-0 pointer-events-none transition-all duration-300 transform translate-y-4"></div>
 
   <!-- Scripts -->
-  <script src="js/translations.js"></script>
-  <script src="js/three-scene.js"></script>
-  <script src="js/knowledge-base.js"></script>
-  <script src="js/assistant.js"></script>
-  <script src="js/app.js"></script>
+  <script src="js/translations.js?v=13"></script>
+  <script src="js/three-scene.js?v=13"></script>
+  <script src="js/knowledge-base.js?v=13"></script>
+  <script src="js/assistant.js?v=13"></script>
+  <script src="js/app.js?v=13"></script>
 </body>
 </html>
