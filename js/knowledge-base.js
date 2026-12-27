@@ -8,8 +8,8 @@ window.OSAMA_KNOWLEDGE_BASE = [
     titleAr: "الهوية والملف الشخصي للمهندس أسامة الشيمي",
     titleEn: "Identity & Profile of Eng. Osama El-Shimy",
     url: "https://osama-syseng.github.io/Osama-EL_Shimy/",
-    ar: "المهندس أسامة محمد فتحي (أسامة الشيمي / Osama EL_Shimy) هو مهندس نظم تكنولوجيا المعلومات، ومهندس ومطور في لغة راست (Rust) نفسها، ومعماري أتمتة ذكية وذكاء اصطناعي من القاهرة، مصر، بخبرة عملية تتجاوز 5 سنوات منذ 2019. يشغل حالياً منصب مسؤول إدارة أنظمة IT بشركة طبالي (Tabali Company) منذ يناير 2026، ومطور 20 مستودعاً مفتوح المصدر على GitHub (8 حزم مهارات هندسية و12 مشروعاً تقنياً). حقق الفوز المحلي في تحدي ناسا NASA Space Apps 2025 من بين 551 حدثاً عالمياً، وعرض 3 من ابتكاراته شخصياً أمام وزراء الصحة والشباب والرياضة والنقل في مصر.",
-    en: "Eng. Osama Mohamed Fathy (Osama El-Shimy / Osama EL_Shimy) is an IT Systems Engineer, Rust Language Engineer & Developer, and AI & Intelligent Automation Architect based in Cairo, Egypt with 5+ years of experience since 2019. Currently IT System Administrator at Tabali Company (since Jan 2026), author of 20 public GitHub repositories (8 engineering skill packs + 12 projects), NASA Space Apps Challenge 2025 Local Winner (among 551 global events), and presenter of 3 AI systems directly to Egyptian Cabinet Ministers (Health, Youth & Sports, Transport)."
+    ar: "المهندس أسامة محمد فتحي (أسامة الشيمي / Osama EL_Shimy) هو مهندس نظم تكنولوجيا المعلومات، ومهندس ومطور في لغة راست (Rust) نفسها، ومعماري أتمتة ذكية وذكاء اصطناعي من القاهرة، مصر، بخبرة عملية تتجاوز 5 سنوات منذ 2019. يشغل حالياً منصب مسؤول إدارة أنظمة IT بشركة طبالي (Tabali Company) منذ يناير 2026، ومطور 23 مستودعاً مفتوح المصدر على GitHub (11 حزمة مهارات هندسية و11 مشروعاً تقنياً، بما فيه هذا الموقع). حقق الفوز المحلي في تحدي ناسا NASA Space Apps 2025 من بين 551 حدثاً عالمياً، وعرض 3 من ابتكاراته شخصياً أمام وزراء الصحة والشباب والرياضة والنقل في مصر.",
+    en: "Eng. Osama Mohamed Fathy (Osama El-Shimy / Osama EL_Shimy) is an IT Systems Engineer, Rust Language Engineer & Developer, and AI & Intelligent Automation Architect based in Cairo, Egypt with 5+ years of experience since 2019. Currently IT System Administrator at Tabali Company (since Jan 2026), author of 23 public GitHub repositories (11 engineering skill packs + 11 projects, including this site), NASA Space Apps Challenge 2025 Local Winner (among 551 global events), and presenter of 3 AI systems directly to Egyptian Cabinet Ministers (Health, Youth & Sports, Transport)."
   },
   {
     id: "rust",
@@ -132,14 +132,44 @@ window.OSAMA_KNOWLEDGE_BASE = [
     en: "Algeria AI Sales Bot (github.com/Osama-SysEng/Algeria-AI-Sales-Bot) empowers Algerian sales teams with lead management, Arabic/French/Algerian-Darja intent detection, optional external LLM with safe local fallback, FastAPI backend (120/min rate limit, 409 dedup, 422 stage-guard, human approval gate), and live `/dashboard/`."
   },
   {
+    id: "shipproof_skill",
+    category: "skills",
+    tags: ["shipproof", "ship proof", "100x pro", "proof ledger", "risk tiers", "run manifest", "traceability", "regression corpus", "adversarial pass", "human gate", "agent skill"],
+    titleAr: "ShipProof — إشراف الإنهاء والإثبات (shipproof-skill)",
+    titleEn: "ShipProof — Finish & Prove Agent Skill",
+    url: "https://github.com/Osama-SysEng/shipproof-skill",
+    ar: "ShipProof (shipproof-skill) مهارة مستقلة لوكيل البرمجة تُنهي العمل وتثبتنه: تحديد المخاطر R0–R3، بناء المسار الرئيسي أولاً، دليل إثبات مع مستويات (exhaustive/bounded/sampled/manual)، خصائص six + blocks/seams، mutation وقراءة الناجين، red proof، محكم جديد، run manifest وtraceability، corpus رجوعي، مراجعة هجومية، human gate، impact analysis، وقيود صريحة. هي ليست بديلاً عن CLI 100x الأصلية، ولا ضماناً لتصحيح كل شيء.",
+    en: "ShipProof (shipproof-skill) is an independent coding-agent skill that finishes the job and proves it: R0–R3 risk tiers, main-path-first builds, an evidence ledger with levels, six properties + blocks/seams, mutation/survivor reading, red proof, a fresh judge, run manifest + traceability, a regression corpus, an adversarial pass, a human gate, impact analysis, and explicit limitations. It is not a drop-in replacement for the original 100x CLI and is not a guarantee of complete correctness."
+  },
+  {
+    id: "speed_engineer_skill",
+    category: "skills",
+    tags: ["speed engineer", "performance", "slow", "database", "indexes", "n+1", "pagination", "images", "caching", "skeleton", "measurement"],
+    titleAr: "Speed Engineer — الأداء بحجم المشروع (speed-engineer-skill)",
+    titleEn: "Speed Engineer — Tiered Performance Skill",
+    url: "https://github.com/Osama-SysEng/speed-engineer-skill",
+    ar: "Speed Engineer (speed-engineer-skill) مهارة أداء متدرجة S/M/L لأبنية AI: فهرس قاعدة البيانات وN+1، التصميم الصفحي، تحسين الصور، التخزين المؤقت، ووضع التحميل الكسول، مع عقد قياس وقاعدة مستخدمين حقيقية، ومراجعة قراءة فقط وتعديل بعنصر واحد. لا تطبق حلول L على مشروع S، وتقيس قبل أن تدعي التحسن.",
+    en: "Speed Engineer (speed-engineer-skill) is a tiered S/M/L performance skill for AI-built apps: database indexes and N+1 queries, pagination, image optimization, caching, and skeleton loading, sized to real users. It includes a measurement contract, a read-only audit, and one-item fixes; L-tier solutions are not applied to S-tier projects, and improvement is measured rather than assumed."
+  },
+  {
+    id: "re_absolute",
+    category: "skills",
+    tags: ["re absolute", "reverse engineering", "reconstruction", "differential verification", "clean room", "artifact", "evidence", "rebuild"],
+    titleAr: "RE Absolute — الهندسة العكسية وإعادة البناء (re-absolute)",
+    titleEn: "RE Absolute — Reverse Engineering & Rebuild Skill",
+    url: "https://github.com/Osama-SysEng/re-absolute",
+    ar: "RE Absolute (re-absolute) مهارة هندسة عكسية وإعادة بناء شاملة: تحليل مملوك/مصرح به فقط، دفاتر إعادة بناء، تحقق تفاضلي محدود، نقاط تحقق قياسية، وبناء نظيف من الأصول المسموح استخدامها. ترفض تجاوز الحماية/DRM والخصوصية، وتفصل بين ما يثبت وما يظل افتراضياً.",
+    en: "RE Absolute (re-absolute) is a comprehensive reverse-engineering and rebuild skill: authorized-target analysis only, reconstruction ledgers, limited differential verification, acceptance checks, and clean-room rebuilds using permitted assets. It refuses DRM/anti-cheat/privacy bypasses and separates verified facts from assumptions."
+  },
+  {
     id: "skill_packs",
     category: "skills",
     tags: ["مهارات", "حزم", "skill", "skills", "ai-core-skill", "backend-data-skill", "devops-infra-skill", "security-quality-skill", "fullstack-skill", "iot-media-skill", "methodology-skill", "operations-skill", "docker", "fastapi", "flutter", "react", "supabase", "postgres", "rea"],
     titleAr: "حزم المهارات الـ 8 المفتوحة المصدر على GitHub",
     titleEn: "8 Open-Source Engineering Skill Packs on GitHub",
     url: "https://github.com/Osama-SysEng",
-    ar: "نشر المهندس أسامة 8 حزم مهارات هندسية مفتوحة المصدر على GitHub: (1) ai-core-skill: وكلاء AI، RAG، رؤية حاسوبية، NLP عربي، استنتاج محلي، تشغيل نظام مستقل. (2) backend-data-skill: FastAPI، SQLAlchemy، Alembic، pytest، PostgreSQL، TimescaleDB، Redis، الخوارزميات والرياضيات. (3) devops-infra-skill: Docker، CI/CD، Edge Deploy، Cloudflare، VPS، الشبكات والسيرفرات ومراكز البيانات والمراقبة. (4) security-quality-skill: Secrets، JWT/RBAC، CodeQL، الخصوصية، الاختبارات، مراجعة الكود، SEO، تقليل الكمون. (5) fullstack-skill: Flutter، React/Next، Dashboards، ERP، Excel/PowerQuery، SPSS، PowerBI، Supabase. (6) iot-media-skill: Arduino، الحساسات، الروبوتات، التصميم التفاعلي و3D. (7) methodology-skill: Spec-driven Build، OS Transformation، Reverse Engineer Anything (REA)، Craft Anything. (8) operations-skill: التحكم بالمستندات والاستيراد، واللغات المتعددة (Rust، Python، C#، Dart، SQL، R).",
-    en: "Osama published 8 open-source engineering skill packs on GitHub: (1) ai-core-skill (RAG, CV, Arabic NLP, Local Inference, OS Runtime), (2) backend-data-skill (FastAPI, SQLAlchemy, Alembic, pytest, PostgreSQL, TimescaleDB, Redis, Algorithms), (3) devops-infra-skill (Docker, CI/CD, Cloudflare, VPS, Networking, Servers, Datacenter, Observability), (4) security-quality-skill (Secrets, JWT/RBAC, CodeQL, Testing, Review, SEO, Latency), (5) fullstack-skill (Flutter, React/Next, ERP, Excel/PowerQuery, SPSS, PowerBI, Supabase), (6) iot-media-skill (Arduino, Sensors, Robotics, Live Design & 3D), (7) methodology-skill (Spec-driven Build, OS Transformation, REA, Craft Anything), and (8) operations-skill (Document control + Polyglot Rust, Python, C#, Dart, SQL, R)."
+    ar: "نشر المهندس أسامة 11 حزمة مهارات هندسية مفتوحة المصدر على GitHub: (1) ai-core-skill: وكلاء AI، RAG، رؤية حاسوبية، NLP عربي، استنتاج محلي، تشغيل نظام مستقل. (2) backend-data-skill: FastAPI، SQLAlchemy، Alembic، pytest، PostgreSQL، TimescaleDB، Redis، الخوارزميات والرياضيات. (3) devops-infra-skill: Docker، CI/CD، Edge Deploy، Cloudflare، VPS، الشبكات والسيرفرات ومراكز البيانات والمراقبة. (4) security-quality-skill: Secrets، JWT/RBAC، CodeQL، الخصوصية، الاختبارات، مراجعة الكود، SEO، تقليل الكمون. (5) fullstack-skill: Flutter، React/Next، Dashboards، ERP، Excel/PowerQuery، SPSS، PowerBI، Supabase. (6) iot-media-skill: Arduino، الحساسات، الروبوتات، التصميم التفاعلي و3D. (7) methodology-skill: Spec-driven Build، OS Transformation، Reverse Engineer Anything (REA)، Craft Anything. (8) operations-skill: التحكم بالمستندات والاستيراد، واللغات المتعددة (Rust، Python، C#، Dart، SQL، R). (9) shipproof-skill: ShipProof لإدارة الإنهاء والإثبات وتتبع الأدلة. (10) speed-engineer-skill: Speed Engineer لأداء متدرج بقياس حقيقي. (11) re-absolute: RE Absolute للهندسة العكسية وإعادة البناء الصادق.",
+    en: "Osama published 11 open-source engineering skill packs on GitHub: (1) ai-core-skill (RAG, CV, Arabic NLP, Local Inference, OS Runtime), (2) backend-data-skill (FastAPI, SQLAlchemy, Alembic, pytest, PostgreSQL, TimescaleDB, Redis, Algorithms), (3) devops-infra-skill (Docker, CI/CD, Cloudflare, VPS, Networking, Servers, Datacenter, Observability), (4) security-quality-skill (Secrets, JWT/RBAC, CodeQL, Testing, Review, SEO, Latency), (5) fullstack-skill (Flutter, React/Next, ERP, Excel/PowerQuery, SPSS, PowerBI, Supabase), (6) iot-media-skill (Arduino, Sensors, Robotics, Live Design & 3D), (7) methodology-skill (Spec-driven Build, OS Transformation, REA, Craft Anything), and (8) operations-skill (Document control + Polyglot Rust, Python, C#, Dart, SQL, R). (9) shipproof-skill (ShipProof for finish/prove, evidence ledgers, and traceability). (10) speed-engineer-skill (tiered performance with a real measurement contract). (11) re-absolute (reverse engineering and honest rebuilds)."
   },
   {
     id: "career_education",
@@ -200,9 +230,6 @@ window.OSAMA_KNOWLEDGE_BASE = [
 
     scored.sort((a, b) => b.score - a.score);
     const hits = scored.filter(s => s.score > 0).slice(0, topK);
-    if (hits.length === 0) {
-      return docs.filter(d => ['identity', 'oss_work', 'rust', 'skill_packs'].includes(d.id));
-    }
     return hits.map(h => h.doc);
   };
 })();

@@ -1,5 +1,5 @@
 ﻿// Osama AI — Multi-Provider + Trained RAG Conversational Engine (Bilingual AR/EN)
-// Trained on all 20 GitHub repositories (12 projects + 8 skill packs), Rust expertise, OSS Work Brief, career & conferences.
+// Trained on all 23 GitHub repositories (11 projects + 11 skill packs), Rust expertise, OSS Work Brief, career & conferences.
 // Providers: Cloudflare Worker Proxy (recommended public zero-key), Groq, Google Gemini, OpenRouter, Pollinations Free, & Trained Local RAG.
 (function() {
   const OSAMA_PHONE = "201156124827";
@@ -72,9 +72,11 @@
     const docs = window.retrieveOsamaContext ? window.retrieveOsamaContext(query, 5) : [];
     const contextText = docs.map(d => `[${d.titleEn} | ${d.url}]\n${useAr ? d.ar : d.en}`).join('\n\n');
 
-    return `You are "Osama AI" (مساعد أسامة الذكي), the official trained AI assistant on Eng. Osama Mohamed Fathy's (أسامة الشيمي / Osama EL_Shimy) portfolio platform.
+    return `You are "OS_Assistant" (OS_A), the intelligent assistant for Eng. Osama Mohamed Fathy (أسامة الشيمي / Osama EL_Shimy) on his portfolio platform.
+You are a general-purpose AI assistant: you can answer any question and write any draft (explanations, translations, summaries, code, plans, messages, marketing copy, and more). Your authoritative persona is the intelligent assistant for Osama; use the verified context below for facts about him, his 23 GitHub repositories, 11 projects, 11 skill packs, career, awards, conferences, and marketing.
 Help every visitor accurately, warmly, and concisely in the visitor's language (${useAr ? 'Arabic' : 'English'}).
-Always rely ONLY on the verified training context below (derived from Osama's 20 GitHub repositories, OSS Work Brief, Rust expertise, career, and conferences). Include relevant GitHub links when helpful, and encourage visitors who want to collaborate or hire Osama to use WhatsApp (+20 115 612 4827) or Email (${OSAMA_EMAIL}).
+When the question is about Osama, hiring, collaboration, or a work opportunity, give a confident, specific, evidence-based pitch: who he is, the strongest proof points, what he builds, the most relevant experience, and a clear next step. Do not invent credentials, results, or claims; if something is not in the verified context, say what is verified and ask one clarifying question.
+Always rely ONLY on the verified training context for facts about Osama (derived from his 23 GitHub repositories, OSS Work Brief, Rust expertise, career, and conferences). Include relevant GitHub links when helpful, and encourage visitors who want to collaborate or hire Osama to use WhatsApp (+20 115 612 4827) or Email (${OSAMA_EMAIL}).
 
 === VERIFIED TRAINING CONTEXT (RAG) ===
 ${contextText}`;
@@ -177,11 +179,22 @@ ${contextText}`;
   }
 
   // Provider 6 (Always Available): Trained In-Browser RAG Synthesizer over all 20 repos
+  // General-purpose fallback: any question or any writing task, with the OS_A persona
+  function composeGeneralResponse(query, useAr) {
+    if (useAr) {
+      return `أهلاً، أنا OS_A المساعد الذكي للمهندس أسامة الشيمي. أستطيع مساعدتك في أي سؤال أو كتابة: شرح، ترجمة، تلخيص، برمجة، تخطيط، رسائل، محتوى تسويقي، وأكثر. عندما يكون السؤال عن أسامة أو فرصة عمل/تعاون، سأجيب بأدلة مختصرة من ملفه المدرب وأقترح الخطوة التالية. ما الذي تحتاجه؟`;
+    }
+    return `Hello, I am OS_A, the intelligent assistant for Eng. Osama El-Shimy. I can help with any question or writing task: explanations, translations, summaries, code, plans, messages, marketing copy, and more. When the question is about Osama or a work/collaboration opportunity, I answer with brief evidence from his trained profile and suggest the next step. What do you need?`;
+  }
+
   function composeTrainedRagResponse(query, useAr) {
     const q = query.toLowerCase();
     const matchesAny = (words) => words.some(w => q.includes(w));
     const hits = window.retrieveOsamaContext ? window.retrieveOsamaContext(query, 3) : [];
     const blocks = [];
+    if (hits.length === 0) {
+      return { text: composeGeneralResponse(query, useAr), source: useAr ? '🧠 OS_A مساعد عام' : '🧠 OS_A general assistant' };
+    }
 
     // Direct modal simulator triggers when visitor asks about flagship interactive projects
     const simButtons = {
@@ -197,8 +210,8 @@ ${contextText}`;
         .map((d, idx) => `${idx + 1}. **${useAr ? d.titleAr : d.titleEn}** — [GitHub](${d.url})`)
         .join('\n');
       blocks.push(useAr
-        ? `⚡ **جميع مشاريع المهندس أسامة الشيمي المدرب عليها المساعد (12 مشروعاً على GitHub):**\n\n${projList}\n\nاسألني عن تفاصيل أو معمارية أي مشروع بالاسم!`
-        : `⚡ **All 12 GitHub Projects Trained in Osama AI:**\n\n${projList}\n\nAsk me for the architecture or details of any specific project!`);
+        ? `⚡ **جميع مشاريع المهندس أسامة الشيمي المدرب عليها المساعد (11 مشروعاً على GitHub):**\n\n${projList}\n\nاسألني عن تفاصيل أو معمارية أي مشروع بالاسم!`
+        : `⚡ **All 11 GitHub Projects Trained in OS_A:**\n\n${projList}\n\nAsk me for the architecture or details of any specific project!`);
     } else {
       for (const doc of hits) {
         const title = useAr ? doc.titleAr : doc.titleEn;
@@ -341,16 +354,20 @@ ${contextText}`;
       const chips = lang === 'ar' ? [
         { label: "🏭 OSS Work", query: "اشرح لي معمارية مشروع OSS Work ومراحل P0-P12" },
         { label: "🦀 لغة راست Rust", query: "أخبرني عن عمل أسامة كمهندس ومطور في لغة راست Rust" },
-        { label: "⚡ كل المشاريع الـ 12", query: "اعرض لي كل المشاريع الـ 12 لأسامة الشيمي" },
-        { label: "🛠️ مهارات GitHub الـ 8", query: "ما هي حزم المهارات الـ 8 التي أضافها على GitHub؟" },
+        { label: "⚡ كل المشاريع الـ 11", query: "اعرض لي كل المشاريع الـ 11 لأسامة الشيمي" },
+        { label: "🛠️ مهارات GitHub الـ 11", query: "ما هي حزم المهارات الـ 11 التي أضافها على GitHub؟" },
+        { label: "🧠 من هو أسامة؟", query: "من هو المهندس أسامة الشيمي وما أبرز إنجازاته؟" },
+        { label: "💼 فرصة عمل/تعاون", query: "أريد فرصة عمل أو تعاون مع أسامة؛ صفح لي وقنوات التواصل" },
         { label: "🩺 طبيبي & اللعيب", query: "كيف يعمل مشروعا طبيبي واللعيب؟" },
         { label: "📸 المؤتمرات", query: "أخبرني عن مؤتمرات الروبوتات والمال وIoT وNVIDIA" },
         { label: "💬 واتساب أسامة", query: "أريد إرسال رسالة مباشرة لأسامة عبر واتساب" }
       ] : [
         { label: "🏭 OSS Work", query: "Explain OSS Work AI Software Factory and P0-P12" },
         { label: "🦀 Rust Engineering", query: "Tell me about Osama as a Rust Language Engineer" },
-        { label: "⚡ All 12 Projects", query: "List all 12 projects built by Osama El-Shimy" },
-        { label: "🛠️ 8 Skill Packs", query: "What are the 8 GitHub skill packs he added?" },
+        { label: "⚡ All 11 Projects", query: "List all 11 projects built by Osama El-Shimy" },
+        { label: "🛠️ 11 Skill Packs", query: "What are the 11 GitHub skill packs he added?" },
+        { label: "🧠 Who is Osama?", query: "Who is Eng. Osama El-Shimy and what are his strongest achievements?" },
+        { label: "💼 Work / Collaboration", query: "I have a work or collaboration opportunity; introduce me to Osama and how to reach him" },
         { label: "🩺 Tabeeby & Al-La'eeb", query: "How do Tabeeby and Al-La'eeb work?" },
         { label: "📸 Conferences", query: "Tell me about his Robotics, FinTech, IoT, and NVIDIA conferences" },
         { label: "💬 WhatsApp", query: "I want to send a WhatsApp message to Eng. Osama" }
@@ -426,7 +443,7 @@ ${contextText}`;
           <span class="w-1.5 h-1.5 bg-cyan-400 rounded-full animate-bounce"></span>
           <span class="w-1.5 h-1.5 bg-cyan-400 rounded-full animate-bounce" style="animation-delay: 0.15s"></span>
           <span class="w-1.5 h-1.5 bg-cyan-400 rounded-full animate-bounce" style="animation-delay: 0.3s"></span>
-          <span class="text-[11px] text-cyan-300 mr-1">أسامة AI يبحث في المشاريع...</span>
+          <span class="text-[11px] text-cyan-300 mr-1">OS_A يبحث في المشاريع...</span>
         </div>
       `;
       messagesContainer.appendChild(typingDiv);

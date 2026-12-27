@@ -14,7 +14,7 @@ const translations = {
       experience: "المسيرة المهنية",
       education: "التعليم والشهادات",
       contact: "تواصل معي",
-      assistant: "مساعد أسامة الذكي",
+      assistant: "OS_A",
       downloadCv: "تحميل السيرة الذاتية",
       hireMe: "وظفني الآن"
     },
@@ -24,9 +24,9 @@ const translations = {
       greeting: "مرحباً بكم في منصة Osama الرسمية، أنا",
       name: "أسامة محمد فتحي (أسامة الشيمي)",
       role: "مهندس نظم تكنولوجيا المعلومات · مهندس ومطور في لغة راست (Rust) · معماري الذكاء الاصطناعي والأتمتة",
-      tagline: "مهندس ومطور في لغة راست (Rust) نفسها، وباني مصنع البرمجيات بالذكاء الاصطناعي OSS Work، ومنصات مراقبة فورية، و8 حزم مهارات مفتوحة المصدر على GitHub، ونماذج ذكاء اصطناعي فائزة بجوائز دولية وحكومية عُرضت أمام وزراء في الحكومة المصرية.",
+      tagline: "مهندس ومطور في لغة راست (Rust) نفسها، وباني مصنع البرمجيات بالذكاء الاصطناعي OSS Work، ومنصات مراقبة فورية، و11 حزمة مهارات مفتوحة المصدر على GitHub، ونماذج ذكاء اصطناعي فائزة بجوائز دولية وحكومية عُرضت أمام وزراء في الحكومة المصرية.",
       ctaProjects: "استكشف المشاريع الفائزة",
-      ctaChat: "تحدث مع مساعد أسامة الذكي",
+      ctaChat: "تحدث مع OS_A",
       whatsappBtn: "مراسلة واتساب فورية",
       emailBtn: "مراسلة بالبريد الإلكتروني",
       stats: {
@@ -41,7 +41,7 @@ const translations = {
       heading: "عن المهندس أسامة الشيمي (أسامة محمد فتحي)",
       subheading: "مهندس ومطور في لغة راست (Rust) · هندسة النظم · الذكاء الاصطناعي التوليدي والأتمتة",
       bio1: "مهندس نظم تكنولوجيا معلومات ومهندس ومطور في لغة راست (Rust) نفسها، ومعماري أتمتة ذكية بخبرة تتجاوز 5 سنوات في هندسة النظم عالية الأداء، وتطوير الأنظمة الآمنة بالذاكرة، وتكامل أنظمة ERP (SAP, Odoo, Salesforce)، والبنية التحتية السحابية، ووكلاء الذكاء الاصطناعي المستقلين.",
-      bio2: "مبتكر مستقل وراء 20 مستودعاً مفتوح المصدر على GitHub (تشمل 8 حزم مهارات هندسية متخصصة و12 مشروعاً تقنياً أبرزها OSS Work مصنع البرمجيات بالذكاء الاصطناعي)، و5 مشاريع ذكاء اصطناعي حاصدة لجوائز كبرى — عُرض ثلاثة منها مباشرة على وزراء في الحكومة المصرية (الصحة، الشباب والرياضة، والنقل) — إلى جانب الفوز المحلي في تحدي ناسا NASA Space Apps 2025 من بين 551 حدثاً عالمياً، والمشاركة الفعالة في مؤتمرات الذكاء الاصطناعي والروبوتات وتكنولوجيا المال وإنترنت الأشياء وإنفيديا.",
+      bio2: "مبتكر مستقل وراء 23 مستودعاً مفتوح المصدر على GitHub (تشمل 11 حزمة مهارات هندسية متخصصة و11 مشروعاً تقنياً أبرزها OSS Work مصنع البرمجيات بالذكاء الاصطناعي)، و5 مشاريع ذكاء اصطناعي حاصدة لجوائز كبرى — عُرض ثلاثة منها مباشرة على وزراء في الحكومة المصرية (الصحة، الشباب والرياضة، والنقل) — إلى جانب الفوز المحلي في تحدي ناسا NASA Space Apps 2025 من بين 551 حدثاً عالمياً، والمشاركة الفعالة في مؤتمرات الذكاء الاصطناعي والروبوتات وتكنولوجيا المال وإنترنت الأشياء وإنفيديا.",
       location: "القاهرة، مصر",
       email: "ososama7979@gmail.com",
       phone: "+20 115 612 4827",
@@ -171,7 +171,7 @@ const translations = {
     // Technical Skills
     skills: {
       heading: "المهارات وحزم GitHub والترسانة التقنية",
-      subheading: "مهندس ومطور في لغة راست (Rust) نفسها مع 8 حزم مهارات هندسية مفتوحة المصدر منشورة على GitHub",
+      subheading: "مهندس ومطور في لغة راست (Rust) نفسها مع 11 حزمة مهارات هندسية مفتوحة المصدر منشورة على GitHub",
       categories: {
         rust: "هندسة لغة راست وتطوير الأنظمة (Rust Engineering)",
         ai: "الذكاء الاصطناعي والوكلاء (ai-core-skill)",
@@ -182,6 +182,11 @@ const translations = {
         iot: "الروبوتات وإنترنت الأشياء والوسائط 3D (iot-media-skill)",
         methodology: "منهجيات البناء والهندسة العكسية (methodology-skill)",
         operations: "العمليات وتعدد لغات البرمجة (operations-skill)"
+      },
+      new: {
+        shipproof: "ShipProof — إشراف الإنهاء والإثبات (shipproof-skill)",
+        speed: "Speed Engineer — الأداء بحجم المشروع (speed-engineer-skill)",
+        rea: "RE Absolute — الهندسة العكسية وإعادة البناء (re-absolute)"
       }
     },
     // Experience
@@ -279,14 +284,15 @@ const translations = {
     },
     // AI Assistant Widget
     assistant: {
-      title: "مساعد أسامة الذكي",
-      status: "متصل · مدرب على 20 مستودعاً (RAG + Multi-Provider)",
+      title: "OS_Assistant (OS_A)",
+      subtitle: "المساعد الذكي للمهندس أسامة الشيمي",
+      status: "متصل · مدرب على 23 مستودعاً (RAG + Multi-Provider)",
       placeholder: "اسألني أي شيء عن أسامة: مهاراته، لغة راست، مشاريعه، مؤتمراته أو تواصل معه...",
       send: "إرسال",
-      welcome: "أهلاً بك في منصة Osama! أنا المساعد الذكي للمهندس أسامة محمد الشيمي (مهندس ومطور في لغة راست Rust، وخبير النظم والذكاء الاصطناعي). اسألني عن أي شيء يخص خبراته، أو مهاراته الـ 8 على GitHub، أو مشاريعه، أو مشاركاته في مؤتمرات الروبوتات والمال وIoT وإنفيديا، أو أرسل له رسالة فورية!",
+      welcome: "أهلاً، أنا OS_A المساعد الذكي للمهندس أسامة الشيمي. يمكنني الإجابة عن أي سؤال أو كتابة أي شيء، وعن أسامة وفرص العمل أجيب بأدلة من مشاريعه وتسويقه. كيف أساعدك؟",
       quickPrompts: [
         "أخبرني عن عمل أسامة كمهندس ومطور في لغة راست Rust 🦀",
-        "ما هي حزم المهارات الـ 8 التي أضافها على GitHub؟",
+        "ما هي حزم المهارات الـ 11 التي أضافها على GitHub؟",
         "أريد رؤية صور المؤتمرات (الروبوتات، الفنتك، IoT، NVIDIA)",
         "حدثني عن الفوز في تحدي ناسا Space Apps 2025",
         "ما هي المشاريع الثلاثة المعروضة على وزراء مصر؟",
@@ -308,7 +314,7 @@ const translations = {
       experience: "Experience",
       education: "Education",
       contact: "Contact",
-      assistant: "Osama AI",
+      assistant: "OS_A",
       downloadCv: "Download Resume",
       hireMe: "Hire Me"
     },
@@ -318,9 +324,9 @@ const translations = {
       greeting: "Welcome to Osama Platform, I am",
       name: "Osama Mohamed Fathy (Osama EL_Shimy)",
       role: "IT Systems Engineer · Rust Language Engineer & Developer · AI & Intelligent Automation Architect",
-      tagline: "Rust language engineer & core systems developer building real-time monitoring platforms, 8 open-source GitHub engineering skill packs, autonomous enterprise automation, and award-winning AI models presented to Egyptian Government Ministers.",
+      tagline: "Rust language engineer & core systems developer building real-time monitoring platforms, 11 open-source GitHub engineering skill packs, autonomous enterprise automation, and award-winning AI models presented to Egyptian Government Ministers.",
       ctaProjects: "Explore Award-Winning Projects",
-      ctaChat: "Chat with Osama AI",
+      ctaChat: "Chat with OS_A",
       whatsappBtn: "Instant WhatsApp",
       emailBtn: "Send Direct Email",
       stats: {
@@ -335,7 +341,7 @@ const translations = {
       heading: "About Eng. Osama El-Shimy (Osama Mohamed Fathy)",
       subheading: "Rust Language Engineer & Developer · Systems Architecture · Generative AI & Automation",
       bio1: "IT Systems Engineer, Rust Language Engineer & Developer, and Intelligent Automation Architect with 5+ years of experience across high-performance systems engineering, memory-safe Rust development, ERP integration (SAP, Odoo, Salesforce), cloud infrastructure, and autonomous AI agents.",
-      bio2: "Independent innovator behind 20 open-source GitHub repositories (including 8 modular engineering skill packs and 12 production AI/IoT systems led by OSS Work AI Software Factory) and five award-winning AI projects — three presented directly to Egyptian government ministers (Health, Youth & Sports, and Transport) — alongside a Local Winner title at NASA Space Apps Challenge 2025 (selected from 551 events worldwide) and active participation in Robotics, FinTech, IoT, and NVIDIA AI conferences.",
+      bio2: "Independent innovator behind 23 open-source GitHub repositories (including 11 modular engineering skill packs and 11 production AI/IoT systems led by OSS Work AI Software Factory) and five award-winning AI projects — three presented directly to Egyptian government ministers (Health, Youth & Sports, and Transport) — alongside a Local Winner title at NASA Space Apps Challenge 2025 (selected from 551 events worldwide) and active participation in Robotics, FinTech, IoT, and NVIDIA AI conferences.",
       location: "Cairo, Egypt",
       email: "ososama7979@gmail.com",
       phone: "+20 115 612 4827",
@@ -464,8 +470,8 @@ const translations = {
     },
     // Technical Skills
     skills: {
-      heading: "Technical Skills & 8 GitHub Engineering Skill Packs",
-      subheading: "Rust Language Engineer & Developer + 8 modular open-source engineering skill packs published on GitHub",
+      heading: "Technical Skills & 11 GitHub Engineering Skill Packs",
+      subheading: "Rust Language Engineer & Developer + 11 modular open-source engineering skill packs published on GitHub",
       categories: {
         rust: "Rust Language & Core Systems Engineering",
         ai: "AI Core, RAG & Agents (ai-core-skill)",
@@ -476,6 +482,11 @@ const translations = {
         iot: "IoT, Robotics & 3D Media (iot-media-skill)",
         methodology: "Spec-Driven & Reverse Engineering (methodology-skill)",
         operations: "Operations & Polyglot Languages (operations-skill)"
+      },
+      new: {
+        shipproof: "ShipProof — Finish & Prove (shipproof-skill)",
+        speed: "Speed Engineer — Performance at Project Scale (speed-engineer-skill)",
+        rea: "RE Absolute — Reverse Engineering & Rebuild (re-absolute)"
       }
     },
     // Experience
@@ -573,14 +584,15 @@ const translations = {
     },
     // AI Assistant Widget
     assistant: {
-      title: "Osama AI Assistant",
-      status: "Online · Trained on 20 Repos (RAG + Multi-Provider)",
+      title: "OS_Assistant (OS_A)",
+      subtitle: "The intelligent assistant for Eng. Osama El-Shimy",
+      status: "Online · Trained on 23 Repos (RAG + Multi-Provider)",
       placeholder: "Ask anything about Osama: Rust, GitHub skills, projects, conferences, or contact...",
       send: "Send",
-      welcome: "Welcome to Osama Platform! I am Eng. Osama El-Shimy's AI Assistant (IT Systems Engineer, Rust Language Engineer & Developer, and AI Architect). Ask me anything about his Rust work, 8 GitHub skill packs, 11 projects, Robotics/FinTech/IoT/NVIDIA conferences, or message him directly!",
+      welcome: "Hello, I am OS_A, the intelligent assistant for Eng. Osama El-Shimy. I can answer any question or write anything, and when it is about Osama or a work opportunity I answer with evidence from his projects and marketing. How can I help?",
       quickPrompts: [
         "Tell me about Osama's work as a Rust Language Engineer 🦀",
-        "What are the 8 Skill Packs he added on GitHub?",
+        "What are the 11 Skill Packs he added on GitHub?",
         "Show me his conferences (Robotics, FinTech, IoT, NVIDIA)",
         "Tell me about winning NASA Space Apps Challenge 2025",
         "What are the 3 projects presented to Egyptian Ministers?",
